@@ -1,0 +1,1755 @@
+,loc,v(g),n,total_Op,defects,prob,pred,y,correct,category
+2,37.0,4.0,126.0,76.0,True,0.44094738914733117,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+4,78.0,9.0,0.0,0.0,True,0.633566997391845,1,1,True,correct
+8,73.0,10.0,0.0,0.0,True,0.6288966131213727,1,1,True,correct
+10,12.0,3.0,37.0,22.0,True,0.3504438502824409,0,1,False,False negative (missed defect): small module but defective
+13,138.0,22.0,0.0,0.0,True,0.7518101714546581,1,1,True,correct
+14,10.0,1.0,9.0,5.0,True,0.5064926414038751,1,1,True,correct
+15,250.0,49.0,1469.0,1081.0,True,0.7801968882719351,1,1,True,correct
+16,77.0,8.0,284.0,167.0,True,0.46120290202764547,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+22,294.0,43.0,814.0,484.0,True,0.7648015174911207,1,1,True,correct
+23,29.0,3.0,88.0,45.0,True,0.5670657450875982,1,1,True,correct
+30,20.0,3.0,31.0,21.0,True,0.3304204333549018,0,1,False,False negative (missed defect): small module but defective
+37,24.0,3.0,52.0,34.0,True,0.45119355081082424,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+46,110.0,27.0,0.0,0.0,True,0.7550192187400376,1,1,True,correct
+48,119.0,9.0,300.0,174.0,True,0.6583863219818437,1,1,True,correct
+61,14.0,1.0,79.0,40.0,True,0.21623342609616572,0,1,False,False negative (missed defect): small module but defective
+62,19.0,5.0,62.0,34.0,True,0.2629795864772581,0,1,False,False negative (missed defect): small module but defective
+64,13.0,2.0,50.0,27.0,True,0.22779552538251144,0,1,False,False negative (missed defect): small module but defective
+67,20.0,1.0,0.0,0.0,True,0.5281198523363568,1,1,True,correct
+71,12.0,3.0,22.0,12.0,True,0.24216260529786846,0,1,False,False negative (missed defect): small module but defective
+77,106.0,12.0,288.0,165.0,True,0.6942031721582173,1,1,True,correct
+82,4.0,1.0,10.0,6.0,True,0.3359483735254429,0,1,False,False negative (missed defect): small module but defective
+91,49.0,6.0,137.0,83.0,True,0.6272895822213782,1,1,True,correct
+92,45.0,6.0,226.0,123.0,True,0.36296404149750733,0,1,False,False negative (missed defect): other
+100,49.0,3.0,121.0,67.0,True,0.5402390509619279,1,1,True,correct
+112,61.0,8.0,99.0,63.0,True,0.4195117775180445,0,1,False,False negative (missed defect): other
+118,14.0,10.0,97.0,61.0,True,0.2703956282723974,0,1,False,False negative (missed defect): small module but defective
+119,142.0,11.0,128.0,76.0,True,0.6237611256784271,1,1,True,correct
+130,71.0,5.0,223.0,118.0,True,0.5288856295767714,1,1,True,correct
+137,37.0,5.0,143.0,78.0,True,0.3209220440453901,0,1,False,False negative (missed defect): other
+139,20.0,3.0,41.0,27.0,True,0.6011230132647566,1,1,True,correct
+146,4.0,1.0,7.0,4.0,True,0.45532006297419286,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+155,30.0,2.0,86.0,54.0,True,0.42989955060663687,0,1,False,False negative (missed defect): other
+158,36.0,7.0,72.0,46.0,True,0.44604630987156224,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+159,43.0,12.0,70.0,46.0,True,0.5383095665653075,1,1,True,correct
+165,26.0,2.0,89.0,61.0,True,0.4846280272752825,1,1,True,correct
+167,24.0,4.0,0.0,0.0,True,0.3885200332711041,0,1,False,False negative (missed defect): zero Halstead counts (extraction gap)
+174,45.0,8.0,129.0,88.0,True,0.4031184068869962,0,1,False,False negative (missed defect): other
+175,45.0,7.0,121.0,84.0,True,0.4275641732812298,0,1,False,False negative (missed defect): other
+181,25.0,6.0,0.0,0.0,True,0.4382970933206766,0,1,False,False negative (missed defect): zero Halstead counts (extraction gap)
+184,145.0,10.0,382.0,239.0,True,0.669164544174098,1,1,True,correct
+185,5.0,1.0,7.0,4.0,True,0.45532006297419286,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+191,39.0,8.0,129.0,77.0,True,0.4840139328295334,1,1,True,correct
+193,62.0,16.0,226.0,139.0,True,0.5015506978634554,1,1,True,correct
+202,31.0,4.0,41.0,23.0,True,0.4974856929994264,1,1,True,correct
+214,91.0,11.0,245.0,149.0,True,0.6360449131008865,1,1,True,correct
+219,6.0,1.0,10.0,7.0,True,0.3321628681812958,0,1,False,False negative (missed defect): small module but defective
+228,8.0,1.0,14.0,8.0,True,0.5381570656625422,1,1,True,correct
+230,104.0,13.0,309.0,202.0,True,0.6097402202187989,1,1,True,correct
+231,77.0,8.0,264.0,175.0,True,0.571622904171236,1,1,True,correct
+251,15.0,1.0,66.0,41.0,True,0.24931677803658608,0,1,False,False negative (missed defect): small module but defective
+255,27.0,8.0,71.0,45.0,True,0.527177702628799,1,1,True,correct
+257,116.0,2.0,486.0,261.0,True,0.7169350658969784,1,1,True,correct
+259,60.0,8.0,156.0,89.0,True,0.6160051857738081,1,1,True,correct
+265,96.0,1.0,468.0,258.0,True,0.5183182777434829,1,1,True,correct
+274,57.0,7.0,172.0,99.0,True,0.5933226577497913,1,1,True,correct
+276,22.0,2.0,66.0,36.0,True,0.44166561350156563,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+281,61.0,26.0,297.0,177.0,True,0.4250008316665336,0,1,False,False negative (missed defect): other
+288,163.0,5.0,842.0,459.0,True,0.7670561507371454,1,1,True,correct
+304,17.0,2.0,29.0,16.0,True,0.3486989377502988,0,1,False,False negative (missed defect): small module but defective
+307,57.0,3.0,0.0,0.0,True,0.6026210149396002,1,1,True,correct
+309,34.0,7.0,86.0,49.0,True,0.5044537451733538,1,1,True,correct
+314,36.0,4.0,94.0,56.0,True,0.3643637761687578,0,1,False,False negative (missed defect): other
+315,117.0,18.0,296.0,173.0,True,0.7357622168470145,1,1,True,correct
+316,13.0,3.0,30.0,19.0,True,0.3955215949932022,0,1,False,False negative (missed defect): small module but defective
+334,88.0,14.0,335.0,177.0,True,0.6714811455576852,1,1,True,correct
+337,50.0,11.0,238.0,152.0,True,0.4296689161933729,0,1,False,False negative (missed defect): other
+340,35.0,3.0,90.0,58.0,True,0.5412467061807569,1,1,True,correct
+347,18.0,2.0,16.0,10.0,True,0.46701883611503187,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+349,94.0,12.0,240.0,137.0,True,0.7048720246998701,1,1,True,correct
+360,115.0,2.0,580.0,375.0,True,0.6958531538170264,1,1,True,correct
+362,17.0,3.0,23.0,13.0,True,0.4094830809920659,0,1,False,False negative (missed defect): small module but defective
+369,9.0,3.0,24.0,15.0,True,0.3051827120531878,0,1,False,False negative (missed defect): small module but defective
+370,13.0,3.0,32.0,17.0,True,0.23881782522878062,0,1,False,False negative (missed defect): small module but defective
+371,5.0,1.0,13.0,8.0,True,0.34629454023719536,0,1,False,False negative (missed defect): small module but defective
+381,18.0,1.0,0.0,0.0,True,0.5300723280121192,1,1,True,correct
+382,31.0,5.0,55.0,36.0,True,0.3899872921236678,0,1,False,False negative (missed defect): other
+387,21.0,2.0,36.0,20.0,True,0.34132868249129816,0,1,False,False negative (missed defect): small module but defective
+390,21.0,2.0,77.0,52.0,True,0.5017670695509604,1,1,True,correct
+391,6.0,1.0,4.0,3.0,True,0.4756304480039215,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+397,46.0,12.0,125.0,88.0,True,0.35456525456101506,0,1,False,False negative (missed defect): other
+409,367.0,48.0,1091.0,646.0,True,0.7722092611263442,1,1,True,correct
+411,29.0,5.0,124.0,68.0,True,0.36426880603901424,0,1,False,False negative (missed defect): other
+413,49.0,6.0,146.0,85.0,True,0.5086905538240433,1,1,True,correct
+431,10.0,1.0,32.0,17.0,True,0.28112818975267717,0,1,False,False negative (missed defect): small module but defective
+434,169.0,21.0,534.0,332.0,True,0.7389617753420357,1,1,True,correct
+444,54.0,6.0,119.0,76.0,True,0.5674011649198716,1,1,True,correct
+446,123.0,28.0,280.0,177.0,True,0.6904900028375635,1,1,True,correct
+447,86.0,46.0,609.0,384.0,True,0.5131626192115717,1,1,True,correct
+457,20.0,10.0,74.0,45.0,True,0.3564792983173299,0,1,False,False negative (missed defect): small module but defective
+458,60.0,11.0,113.0,64.0,True,0.42135179810546486,0,1,False,False negative (missed defect): other
+460,27.0,5.0,58.0,35.0,True,0.3188366267070604,0,1,False,False negative (missed defect): small module but defective
+468,24.0,2.0,59.0,33.0,True,0.429444990847544,0,1,False,False negative (missed defect): small module but defective
+469,28.0,5.0,110.0,68.0,True,0.3179056626892036,0,1,False,False negative (missed defect): other
+482,22.0,3.0,46.0,26.0,True,0.3993775087543655,0,1,False,False negative (missed defect): small module but defective
+487,97.0,5.0,160.0,96.0,True,0.6661040969623101,1,1,True,correct
+491,16.0,2.0,63.0,40.0,True,0.32590555445695873,0,1,False,False negative (missed defect): small module but defective
+500,92.0,8.0,0.0,0.0,True,0.6289988628906331,1,1,True,correct
+501,92.0,22.0,403.0,224.0,True,0.7319222022031862,1,1,True,correct
+506,97.0,23.0,0.0,0.0,True,0.7644678195825952,1,1,True,correct
+508,27.0,5.0,47.0,29.0,True,0.3412612087755728,0,1,False,False negative (missed defect): small module but defective
+509,48.0,12.0,0.0,0.0,True,0.5511332756766429,1,1,True,correct
+516,16.0,4.0,32.0,19.0,True,0.26867234894049213,0,1,False,False negative (missed defect): small module but defective
+523,7.0,1.0,31.0,22.0,True,0.413991302248863,0,1,False,False negative (missed defect): small module but defective
+524,26.0,4.0,50.0,30.0,True,0.5332700537281064,1,1,True,correct
+526,23.0,4.0,53.0,32.0,True,0.41714706175148225,0,1,False,False negative (missed defect): small module but defective
+528,34.0,2.0,0.0,0.0,True,0.5506685406123132,1,1,True,correct
+531,24.0,5.0,58.0,35.0,True,0.2047470303175375,0,1,False,False negative (missed defect): small module but defective
+540,43.0,15.0,0.0,0.0,True,0.5550626618228711,1,1,True,correct
+542,126.0,10.0,263.0,151.0,True,0.5631948812854316,1,1,True,correct
+543,45.0,11.0,105.0,70.0,True,0.593320892095867,1,1,True,correct
+553,15.0,2.0,24.0,15.0,True,0.2934760232991749,0,1,False,False negative (missed defect): small module but defective
+555,187.0,17.0,288.0,171.0,True,0.7350937339766486,1,1,True,correct
+557,55.0,4.0,130.0,69.0,True,0.5693168341738064,1,1,True,correct
+565,126.0,9.0,366.0,223.0,True,0.6495209911149161,1,1,True,correct
+570,71.0,5.0,279.0,147.0,True,0.4861764275259344,1,1,True,correct
+571,28.0,8.0,150.0,102.0,True,0.47706172349027126,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+577,20.0,5.0,0.0,0.0,True,0.4356637145345054,0,1,False,False negative (missed defect): zero Halstead counts (extraction gap)
+587,139.0,12.0,485.0,285.0,True,0.5226291295236747,1,1,True,correct
+589,14.0,1.0,74.0,44.0,True,0.2515415966168093,0,1,False,False negative (missed defect): small module but defective
+592,92.0,15.0,212.0,136.0,True,0.7021912169079395,1,1,True,correct
+593,87.0,1.0,155.0,78.0,True,0.7100712353793517,1,1,True,correct
+600,87.0,10.0,0.0,0.0,True,0.6299924798384603,1,1,True,correct
+607,20.0,7.0,103.0,57.0,True,0.2880709716865571,0,1,False,False negative (missed defect): small module but defective
+610,18.0,2.0,31.0,19.0,True,0.3668159984675911,0,1,False,False negative (missed defect): small module but defective
+612,17.0,2.0,31.0,19.0,True,0.26260452474678053,0,1,False,False negative (missed defect): small module but defective
+615,69.0,22.0,185.0,112.0,True,0.5436561741788375,1,1,True,correct
+623,41.0,7.0,139.0,77.0,True,0.5330252566283833,1,1,True,correct
+635,40.0,3.0,0.0,0.0,True,0.5470603832306324,1,1,True,correct
+639,28.0,4.0,69.0,44.0,True,0.3819972443927848,0,1,False,False negative (missed defect): other
+649,96.0,5.0,341.0,186.0,True,0.5826407930029457,1,1,True,correct
+655,32.0,4.0,103.0,56.0,True,0.5022326815193588,1,1,True,correct
+657,115.0,19.0,246.0,163.0,True,0.7438894915818423,1,1,True,correct
+661,10.0,2.0,29.0,18.0,True,0.341459769953023,0,1,False,False negative (missed defect): small module but defective
+666,14.0,6.0,66.0,34.0,True,0.21436326213110476,0,1,False,False negative (missed defect): small module but defective
+672,50.0,11.0,0.0,0.0,True,0.5716229692136647,1,1,True,correct
+675,40.0,7.0,107.0,55.0,True,0.5050845856058204,1,1,True,correct
+676,10.0,6.0,151.0,107.0,True,0.2550675235852748,0,1,False,False negative (missed defect): small module but defective
+685,162.0,27.0,492.0,296.0,True,0.7743648849330713,1,1,True,correct
+686,44.0,16.0,474.0,333.0,True,0.4160457978758718,0,1,False,False negative (missed defect): other
+690,84.0,11.0,0.0,0.0,True,0.6458307223803289,1,1,True,correct
+692,65.0,12.0,213.0,124.0,True,0.5326089718111204,1,1,True,correct
+694,32.0,4.0,33.0,20.0,True,0.464392030328572,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+697,57.0,12.0,216.0,127.0,True,0.46874882739175316,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+708,67.0,22.0,299.0,170.0,True,0.4844487844199456,1,1,True,correct
+715,32.0,5.0,80.0,44.0,True,0.4800516955069678,1,1,True,correct
+721,31.0,5.0,98.0,61.0,True,0.30792631093326633,0,1,False,False negative (missed defect): other
+722,33.0,3.0,90.0,51.0,True,0.37130049058241066,0,1,False,False negative (missed defect): other
+727,108.0,14.0,315.0,204.0,True,0.7144600897603848,1,1,True,correct
+732,58.0,10.0,182.0,101.0,True,0.4689408828412257,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+733,44.0,7.0,0.0,0.0,True,0.616337946067202,1,1,True,correct
+734,133.0,36.0,0.0,0.0,True,0.7682291665417713,1,1,True,correct
+736,82.0,24.0,233.0,130.0,True,0.6160016406985762,1,1,True,correct
+737,12.0,4.0,49.0,28.0,True,0.39416584189104703,0,1,False,False negative (missed defect): small module but defective
+739,7.0,2.0,14.0,9.0,True,0.3407879738812109,0,1,False,False negative (missed defect): small module but defective
+748,12.0,4.0,45.0,26.0,True,0.3566422112748623,0,1,False,False negative (missed defect): small module but defective
+766,19.0,5.0,55.0,32.0,True,0.2476478952581072,0,1,False,False negative (missed defect): small module but defective
+772,20.0,2.0,59.0,36.0,True,0.2659100408663787,0,1,False,False negative (missed defect): small module but defective
+777,8.0,1.0,19.0,11.0,True,0.2962073946945297,0,1,False,False negative (missed defect): small module but defective
+779,24.0,3.0,56.0,33.0,True,0.3976051171362728,0,1,False,False negative (missed defect): small module but defective
+780,123.0,29.0,467.0,269.0,True,0.7207640858306615,1,1,True,correct
+785,38.0,3.0,102.0,55.0,True,0.6425137835514763,1,1,True,correct
+788,100.0,25.0,423.0,228.0,True,0.7463173018046624,1,1,True,correct
+790,61.0,13.0,236.0,128.0,True,0.38443350759130973,0,1,False,False negative (missed defect): other
+800,4.0,1.0,9.0,6.0,True,0.345144711318838,0,1,False,False negative (missed defect): small module but defective
+811,23.0,3.0,56.0,36.0,True,0.40737644223762487,0,1,False,False negative (missed defect): small module but defective
+813,7.0,2.0,12.0,7.0,True,0.36459113622296707,0,1,False,False negative (missed defect): small module but defective
+815,23.0,5.0,54.0,32.0,True,0.30801252115177913,0,1,False,False negative (missed defect): small module but defective
+816,12.0,2.0,25.0,13.0,True,0.29266436515610594,0,1,False,False negative (missed defect): small module but defective
+827,15.0,1.0,91.0,59.0,True,0.364004184744791,0,1,False,False negative (missed defect): small module but defective
+832,28.0,3.0,72.0,41.0,True,0.3588318207374447,0,1,False,False negative (missed defect): other
+837,54.0,11.0,136.0,78.0,True,0.47060984054853094,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+857,115.0,8.0,232.0,143.0,True,0.6802955771603267,1,1,True,correct
+859,84.0,15.0,396.0,204.0,True,0.5670574297503638,1,1,True,correct
+862,26.0,4.0,87.0,58.0,True,0.4368617491694403,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+864,46.0,10.0,177.0,103.0,True,0.49706293004825236,1,1,True,correct
+866,6.0,1.0,12.0,7.0,True,0.36023575560111276,0,1,False,False negative (missed defect): small module but defective
+868,15.0,3.0,58.0,39.0,True,0.36311624163484885,0,1,False,False negative (missed defect): small module but defective
+870,121.0,19.0,513.0,351.0,True,0.655995901758225,1,1,True,correct
+876,69.0,14.0,184.0,115.0,True,0.5526634229539324,1,1,True,correct
+891,34.0,7.0,97.0,51.0,True,0.619544391745378,1,1,True,correct
+899,19.0,3.0,34.0,24.0,True,0.5596180063029808,1,1,True,correct
+901,20.0,2.0,0.0,0.0,True,0.5223721624777719,1,1,True,correct
+902,17.0,1.0,39.0,22.0,True,0.3346481430129696,0,1,False,False negative (missed defect): small module but defective
+904,39.0,3.0,134.0,76.0,True,0.4397139672322209,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+908,24.0,3.0,47.0,27.0,True,0.4885303476546667,1,1,True,correct
+913,50.0,7.0,184.0,113.0,True,0.434760842512326,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+915,5.0,1.0,10.0,6.0,True,0.3260830709063451,0,1,False,False negative (missed defect): small module but defective
+918,113.0,25.0,0.0,0.0,True,0.7710921119985525,1,1,True,correct
+927,45.0,4.0,187.0,117.0,True,0.6240267229836699,1,1,True,correct
+931,423.0,32.0,1181.0,673.0,True,0.6526516317647786,1,1,True,correct
+938,78.0,9.0,235.0,145.0,True,0.6956679862356057,1,1,True,correct
+958,321.0,45.0,867.0,474.0,True,0.6516781262509932,1,1,True,correct
+962,14.0,2.0,29.0,21.0,True,0.2636397777818812,0,1,False,False negative (missed defect): small module but defective
+965,51.0,7.0,175.0,93.0,True,0.3933469899150978,0,1,False,False negative (missed defect): other
+976,24.0,3.0,64.0,37.0,True,0.40779587315739874,0,1,False,False negative (missed defect): small module but defective
+983,41.0,6.0,0.0,0.0,True,0.6136009841843473,1,1,True,correct
+985,21.0,2.0,61.0,44.0,True,0.4295038548796422,0,1,False,False negative (missed defect): small module but defective
+990,79.0,14.0,247.0,151.0,True,0.6866463003529101,1,1,True,correct
+994,177.0,18.0,0.0,0.0,True,0.7756077807039652,1,1,True,correct
+999,23.0,6.0,41.0,22.0,True,0.525145627305872,1,1,True,correct
+1001,45.0,8.0,143.0,86.0,True,0.41982130992913436,0,1,False,False negative (missed defect): other
+1008,124.0,18.0,429.0,247.0,True,0.6292447545567993,1,1,True,correct
+1010,29.0,3.0,82.0,44.0,True,0.4475948147324598,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+1017,39.0,8.0,118.0,63.0,True,0.5383795351851077,1,1,True,correct
+1019,83.0,22.0,204.0,122.0,True,0.711851948455265,1,1,True,correct
+1022,229.0,18.0,455.0,268.0,True,0.7216969636234905,1,1,True,correct
+1025,171.0,18.0,579.0,336.0,True,0.763213218817992,1,1,True,correct
+1026,10.0,1.0,9.0,5.0,True,0.4919438958703729,1,1,True,correct
+1028,17.0,2.0,36.0,22.0,True,0.44991313535018174,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+1037,12.0,2.0,49.0,28.0,True,0.4524174495791556,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+1044,19.0,2.0,28.0,15.0,True,0.49577093027970787,1,1,True,correct
+1045,59.0,7.0,211.0,128.0,True,0.5216091047732253,1,1,True,correct
+1047,29.0,5.0,101.0,61.0,True,0.4007532824852894,0,1,False,False negative (missed defect): other
+1060,25.0,2.0,120.0,74.0,True,0.4482667395060578,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+1063,61.0,8.0,146.0,88.0,True,0.5970568298048686,1,1,True,correct
+1067,14.0,3.0,28.0,16.0,True,0.3816318052214377,0,1,False,False negative (missed defect): small module but defective
+1077,56.0,3.0,381.0,247.0,True,0.3848810261280795,0,1,False,False negative (missed defect): other
+1082,34.0,6.0,123.0,72.0,True,0.33095575001488514,0,1,False,False negative (missed defect): other
+1091,31.0,7.0,87.0,54.0,True,0.3670474376152308,0,1,False,False negative (missed defect): other
+1095,37.0,6.0,90.0,49.0,True,0.4335095821040199,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+1096,256.0,43.0,575.0,355.0,True,0.7612765003069405,1,1,True,correct
+1106,14.0,3.0,32.0,16.0,True,0.36254296685873433,0,1,False,False negative (missed defect): small module but defective
+1110,27.0,4.0,42.0,25.0,True,0.5406143202395323,1,1,True,correct
+1112,32.0,3.0,73.0,41.0,True,0.4191308139462302,0,1,False,False negative (missed defect): other
+1113,24.0,3.0,78.0,46.0,True,0.4096281073803238,0,1,False,False negative (missed defect): small module but defective
+1120,25.0,2.0,73.0,43.0,True,0.4437165570409019,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+1122,70.0,12.0,223.0,126.0,True,0.6083094728844974,1,1,True,correct
+1125,35.0,5.0,70.0,41.0,True,0.49894395697491595,1,1,True,correct
+1133,26.0,6.0,0.0,0.0,True,0.3962164661798096,0,1,False,False negative (missed defect): zero Halstead counts (extraction gap)
+1134,18.0,3.0,43.0,23.0,True,0.4662979426134892,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+1139,28.0,9.0,100.0,61.0,True,0.4399871146362431,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+1142,83.0,13.0,212.0,128.0,True,0.6661015889051766,1,1,True,correct
+1145,50.0,16.0,149.0,88.0,True,0.4001411575011804,0,1,False,False negative (missed defect): other
+1150,47.0,4.0,85.0,46.0,True,0.6549553248763217,1,1,True,correct
+1151,39.0,10.0,167.0,103.0,True,0.3722126220826789,0,1,False,False negative (missed defect): other
+1156,39.0,5.0,108.0,67.0,True,0.42322939408416266,0,1,False,False negative (missed defect): other
+1158,41.0,2.0,174.0,91.0,True,0.5257303184092567,1,1,True,correct
+1160,19.0,4.0,48.0,28.0,True,0.3122761193866466,0,1,False,False negative (missed defect): small module but defective
+1161,31.0,6.0,118.0,66.0,True,0.3622395414306163,0,1,False,False negative (missed defect): other
+1163,56.0,6.0,178.0,97.0,True,0.5269451102238311,1,1,True,correct
+1165,6.0,2.0,18.0,11.0,True,0.2700618580400916,0,1,False,False negative (missed defect): small module but defective
+1171,23.0,2.0,38.0,24.0,True,0.46652996068185254,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+1173,31.0,5.0,67.0,44.0,True,0.3904699566738976,0,1,False,False negative (missed defect): other
+1174,45.0,6.0,80.0,52.0,True,0.5728194909513749,1,1,True,correct
+1175,26.0,6.0,88.0,55.0,True,0.353041814831205,0,1,False,False negative (missed defect): small module but defective
+1176,95.0,12.0,244.0,155.0,True,0.668504247231666,1,1,True,correct
+1186,104.0,13.0,0.0,0.0,True,0.6874734231167415,1,1,True,correct
+1190,20.0,3.0,38.0,22.0,True,0.31997851689838885,0,1,False,False negative (missed defect): small module but defective
+1194,28.0,6.0,76.0,46.0,True,0.32882076388088516,0,1,False,False negative (missed defect): other
+1207,133.0,13.0,0.0,0.0,True,0.6785576119172493,1,1,True,correct
+1210,48.0,4.0,138.0,82.0,True,0.5292845813507037,1,1,True,correct
+1214,302.0,3.0,928.0,470.0,True,0.7517917660921146,1,1,True,correct
+1217,21.0,3.0,116.0,76.0,True,0.3943564021247013,0,1,False,False negative (missed defect): small module but defective
+1220,12.0,2.0,19.0,12.0,True,0.4112247017395135,0,1,False,False negative (missed defect): small module but defective
+1225,48.0,9.0,0.0,0.0,True,0.5893900584264938,1,1,True,correct
+1231,59.0,11.0,194.0,119.0,True,0.4906413140439914,1,1,True,correct
+1238,76.0,8.0,0.0,0.0,True,0.6315464267030446,1,1,True,correct
+1243,147.0,21.0,547.0,346.0,True,0.5570919571458285,1,1,True,correct
+1246,26.0,1.0,82.0,49.0,True,0.3092606791069453,0,1,False,False negative (missed defect): small module but defective
+1248,48.0,28.0,235.0,151.0,True,0.48081370348444263,1,1,True,correct
+1249,74.0,10.0,128.0,86.0,True,0.5880251416793673,1,1,True,correct
+1261,20.0,3.0,0.0,0.0,True,0.41443174964745466,0,1,False,False negative (missed defect): zero Halstead counts (extraction gap)
+1267,163.0,18.0,0.0,0.0,True,0.7943993955551213,1,1,True,correct
+1269,156.0,18.0,0.0,0.0,True,0.7943993955551213,1,1,True,correct
+1285,11.0,1.0,26.0,14.0,True,0.41426020821127496,0,1,False,False negative (missed defect): small module but defective
+1293,40.0,5.0,191.0,102.0,True,0.5664921731652687,1,1,True,correct
+1296,41.0,5.0,111.0,73.0,True,0.5638604496510643,1,1,True,correct
+1300,58.0,11.0,156.0,95.0,True,0.5912883424788595,1,1,True,correct
+1301,8.0,1.0,22.0,13.0,True,0.2632223733366612,0,1,False,False negative (missed defect): small module but defective
+1313,104.0,21.0,229.0,134.0,True,0.703545608302051,1,1,True,correct
+1316,14.0,3.0,40.0,22.0,True,0.24921136569129967,0,1,False,False negative (missed defect): small module but defective
+1334,308.0,47.0,1036.0,559.0,True,0.7902618346328741,1,1,True,correct
+1340,128.0,11.0,361.0,205.0,True,0.6442194518191194,1,1,True,correct
+1342,32.0,3.0,116.0,76.0,True,0.5536796829737658,1,1,True,correct
+1354,17.0,2.0,39.0,26.0,True,0.6020631917815435,1,1,True,correct
+1355,69.0,6.0,212.0,138.0,True,0.6267352339942646,1,1,True,correct
+1360,17.0,2.0,46.0,30.0,True,0.5446150085303685,1,1,True,correct
+1365,12.0,1.0,27.0,19.0,True,0.3118666501766181,0,1,False,False negative (missed defect): small module but defective
+1366,20.0,3.0,41.0,28.0,True,0.6540065032704054,1,1,True,correct
+1375,17.0,2.0,38.0,27.0,True,0.6258515069826922,1,1,True,correct
+1382,102.0,15.0,175.0,102.0,True,0.7287229938892595,1,1,True,correct
+1383,94.0,17.0,251.0,157.0,True,0.7009303453192359,1,1,True,correct
+1388,155.0,11.0,540.0,277.0,True,0.4697622085882484,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+1394,10.0,2.0,27.0,16.0,True,0.3625667379865849,0,1,False,False negative (missed defect): small module but defective
+1402,26.0,3.0,57.0,36.0,True,0.4050553356409124,0,1,False,False negative (missed defect): small module but defective
+1407,101.0,6.0,0.0,0.0,True,0.6543460983639305,1,1,True,correct
+1412,25.0,5.0,68.0,37.0,True,0.30672432158850554,0,1,False,False negative (missed defect): small module but defective
+1414,50.0,2.0,104.0,58.0,True,0.6920173368853368,1,1,True,correct
+1423,43.0,5.0,118.0,71.0,True,0.5529849950148206,1,1,True,correct
+1432,201.0,32.0,520.0,284.0,True,0.625939237511147,1,1,True,correct
+1433,118.0,31.0,468.0,275.0,True,0.6784616846688198,1,1,True,correct
+1435,58.0,12.0,0.0,0.0,True,0.5711361990786615,1,1,True,correct
+1438,89.0,14.0,217.0,139.0,True,0.6552408359036144,1,1,True,correct
+1440,19.0,2.0,56.0,33.0,True,0.38518057601309413,0,1,False,False negative (missed defect): small module but defective
+1444,63.0,6.0,169.0,95.0,True,0.5795050860877798,1,1,True,correct
+1461,28.0,3.0,79.0,49.0,True,0.5165417846103965,1,1,True,correct
+1465,48.0,7.0,169.0,99.0,True,0.6115532336720846,1,1,True,correct
+1467,204.0,29.0,0.0,0.0,True,0.7966516993021395,1,1,True,correct
+1470,69.0,4.0,103.0,61.0,True,0.6094974870399898,1,1,True,correct
+1474,50.0,4.0,103.0,54.0,True,0.5414625019768978,1,1,True,correct
+1481,58.0,11.0,225.0,144.0,True,0.4390189643539451,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+1483,85.0,7.0,0.0,0.0,True,0.634002051135312,1,1,True,correct
+1484,41.0,3.0,76.0,48.0,True,0.639614573775923,1,1,True,correct
+1486,80.0,3.0,340.0,192.0,True,0.5119020954785645,1,1,True,correct
+1494,195.0,6.0,1039.0,595.0,True,0.7610127491762775,1,1,True,correct
+1496,286.0,1.0,1797.0,1019.0,True,0.7466427212066922,1,1,True,correct
+1504,57.0,6.0,158.0,98.0,True,0.610484093926369,1,1,True,correct
+1506,160.0,4.0,498.0,251.0,True,0.703311293146765,1,1,True,correct
+1517,84.0,12.0,155.0,94.0,True,0.6352747587076902,1,1,True,correct
+1532,108.0,15.0,377.0,246.0,True,0.6932675829169385,1,1,True,correct
+1533,107.0,16.0,363.0,227.0,True,0.7293924391072529,1,1,True,correct
+1534,27.0,3.0,66.0,37.0,True,0.4208874075455454,0,1,False,False negative (missed defect): small module but defective
+1538,90.0,18.0,277.0,165.0,True,0.6890649323606858,1,1,True,correct
+1553,57.0,6.0,158.0,86.0,True,0.5197144996274754,1,1,True,correct
+1562,53.0,2.0,279.0,159.0,True,0.4845893334483732,1,1,True,correct
+1592,24.0,8.0,0.0,0.0,True,0.3744522822922847,0,1,False,False negative (missed defect): zero Halstead counts (extraction gap)
+1593,175.0,63.0,737.0,472.0,True,0.5593697465836099,1,1,True,correct
+1594,106.0,27.0,0.0,0.0,True,0.7673793742451652,1,1,True,correct
+1596,101.0,11.0,266.0,154.0,True,0.698240011372605,1,1,True,correct
+1611,23.0,3.0,74.0,54.0,True,0.48538729986249163,1,1,True,correct
+1614,129.0,17.0,314.0,172.0,True,0.7565895590499655,1,1,True,correct
+1616,11.0,1.0,28.0,18.0,True,0.3547652732633205,0,1,False,False negative (missed defect): small module but defective
+1646,193.0,35.0,595.0,356.0,True,0.5603484256340345,1,1,True,correct
+1649,28.0,7.0,0.0,0.0,True,0.4367127174944815,0,1,False,False negative (missed defect): zero Halstead counts (extraction gap)
+1652,116.0,16.0,361.0,219.0,True,0.7331639568802676,1,1,True,correct
+1655,345.0,24.0,0.0,0.0,True,0.7988923232329793,1,1,True,correct
+1663,67.0,12.0,251.0,141.0,True,0.4986678245092811,1,1,True,correct
+1673,110.0,4.0,760.0,412.0,True,0.6409148332442903,1,1,True,correct
+1681,63.0,6.0,157.0,100.0,True,0.6367674064413477,1,1,True,correct
+1682,65.0,10.0,160.0,91.0,True,0.48904765623606716,1,1,True,correct
+1696,31.0,7.0,113.0,62.0,True,0.3702068430981945,0,1,False,False negative (missed defect): other
+1699,129.0,14.0,506.0,313.0,True,0.6980663365697537,1,1,True,correct
+1706,119.0,12.0,398.0,215.0,True,0.6630700389321897,1,1,True,correct
+1710,51.0,9.0,104.0,68.0,True,0.5073503383265706,1,1,True,correct
+1712,89.0,8.0,239.0,133.0,True,0.5337899520148691,1,1,True,correct
+1714,26.0,2.0,78.0,44.0,True,0.5046287153635355,1,1,True,correct
+1715,74.0,9.0,312.0,172.0,True,0.6238017385300682,1,1,True,correct
+1725,135.0,18.0,417.0,260.0,True,0.7453854809931507,1,1,True,correct
+1733,138.0,41.0,328.0,200.0,True,0.7274078739830937,1,1,True,correct
+1738,40.0,6.0,0.0,0.0,True,0.552958850585626,1,1,True,correct
+1740,252.0,33.0,689.0,406.0,True,0.7513855997348302,1,1,True,correct
+1743,51.0,4.0,0.0,0.0,True,0.608692997843752,1,1,True,correct
+1744,7.0,2.0,13.0,9.0,True,0.3475905722533186,0,1,False,False negative (missed defect): small module but defective
+1753,44.0,6.0,143.0,86.0,True,0.6063490125179846,1,1,True,correct
+1754,162.0,25.0,408.0,246.0,True,0.774700439885469,1,1,True,correct
+1759,70.0,17.0,0.0,0.0,True,0.6528289314461283,1,1,True,correct
+1775,50.0,10.0,154.0,96.0,True,0.4474464103429799,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+1776,87.0,22.0,232.0,140.0,True,0.6944463451149538,1,1,True,correct
+1777,74.0,8.0,0.0,0.0,True,0.6261619166245259,1,1,True,correct
+1786,537.0,81.0,1693.0,1001.0,True,0.8407753877079391,1,1,True,correct
+1787,45.0,8.0,117.0,68.0,True,0.5639648957930696,1,1,True,correct
+1789,274.0,17.0,793.0,495.0,True,0.6692539270020285,1,1,True,correct
+1791,84.0,21.0,356.0,197.0,True,0.675805782507873,1,1,True,correct
+1795,32.0,4.0,66.0,35.0,True,0.39761008536652254,0,1,False,False negative (missed defect): other
+1796,24.0,2.0,59.0,31.0,True,0.38184504897808447,0,1,False,False negative (missed defect): small module but defective
+1800,143.0,13.0,486.0,300.0,True,0.720538855731782,1,1,True,correct
+1804,134.0,14.0,422.0,249.0,True,0.7309269163059423,1,1,True,correct
+1806,169.0,31.0,877.0,500.0,True,0.715978430353052,1,1,True,correct
+1810,172.0,22.0,507.0,290.0,True,0.7091974753899649,1,1,True,correct
+1813,350.0,58.0,1105.0,657.0,True,0.7930344204530613,1,1,True,correct
+1819,45.0,6.0,165.0,107.0,True,0.5348976122466388,1,1,True,correct
+1830,188.0,38.0,0.0,0.0,True,0.7879413191153889,1,1,True,correct
+1831,63.0,24.0,155.0,99.0,True,0.42996165331961206,0,1,False,False negative (missed defect): other
+1832,91.0,26.0,223.0,139.0,True,0.6619488122462536,1,1,True,correct
+1833,56.0,9.0,0.0,0.0,True,0.6076073212370364,1,1,True,correct
+1836,53.0,8.0,0.0,0.0,True,0.5879799057250974,1,1,True,correct
+1839,17.0,2.0,40.0,26.0,True,0.44780534829654806,0,1,False,False negative (missed defect): borderline probability (threshold +/- 0.05)
+1847,256.0,74.0,1368.0,842.0,True,0.8185637267156356,1,1,True,correct
+1854,27.0,1.0,88.0,58.0,True,0.42662138671122557,0,1,False,False negative (missed defect): small module but defective
+1859,123.0,8.0,390.0,220.0,True,0.6661005553365615,1,1,True,correct
+1860,97.0,21.0,0.0,0.0,True,0.7641590622487342,1,1,True,correct
+1866,165.0,23.0,515.0,298.0,True,0.7700524791927137,1,1,True,correct
+1867,198.0,23.0,703.0,467.0,True,0.7729885545390802,1,1,True,correct
+1871,214.0,61.0,0.0,0.0,True,0.7874135538412921,1,1,True,correct
+1875,116.0,13.0,215.0,118.0,True,0.6770943274936619,1,1,True,correct
+1876,94.0,23.0,220.0,139.0,True,0.6841389436912202,1,1,True,correct
+1878,172.0,25.0,579.0,352.0,True,0.7719996816329171,1,1,True,correct
+1882,134.0,13.0,367.0,246.0,True,0.7010127310276563,1,1,True,correct
+1888,104.0,13.0,381.0,251.0,True,0.5869600412355834,1,1,True,correct
+1893,19.0,1.0,27.0,15.0,True,0.3470296064286927,0,1,False,False negative (missed defect): small module but defective
+1894,257.0,14.0,0.0,0.0,True,0.7346815218840005,1,1,True,correct
+1897,107.0,10.0,336.0,207.0,True,0.6711574573470358,1,1,True,correct
+1906,288.0,4.0,1294.0,729.0,True,0.7802154827979609,1,1,True,correct
+1910,132.0,14.0,462.0,291.0,True,0.7388729015832196,1,1,True,correct
+1912,63.0,11.0,125.0,85.0,True,0.506622433862637,1,1,True,correct
+1916,242.0,56.0,631.0,369.0,True,0.7808241780595907,1,1,True,correct
+1924,134.0,23.0,0.0,0.0,True,0.7792926808598047,1,1,True,correct
+1940,161.0,13.0,660.0,426.0,True,0.7268047534168717,1,1,True,correct
+1944,790.0,34.0,3281.0,1759.0,True,0.8350534578716783,1,1,True,correct
+1948,466.0,94.0,1780.0,1062.0,True,0.8418190733535053,1,1,True,correct
+1949,107.0,24.0,438.0,281.0,True,0.7148148963437667,1,1,True,correct
+1950,1882.0,286.0,5392.0,3149.0,True,0.8420883252282007,1,1,True,correct
+1964,159.0,4.0,799.0,444.0,False,0.7614018985664668,1,0,False,False positive (false alarm): other
+1969,27.0,3.0,59.0,37.0,False,0.43844816344518805,0,0,True,correct
+1970,177.0,25.0,446.0,255.0,False,0.7632759101953875,1,0,False,False positive (false alarm): large and complex but clean
+1972,40.0,4.0,154.0,81.0,False,0.51092570236801,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+1975,16.0,2.0,21.0,13.0,False,0.31076033470562386,0,0,True,correct
+1977,34.0,4.0,166.0,97.0,False,0.43746701454835085,0,0,True,correct
+1984,175.0,18.0,727.0,457.0,False,0.7556127533472708,1,0,False,False positive (false alarm): large and complex but clean
+1988,50.0,5.0,138.0,78.0,False,0.4451947301191424,0,0,True,correct
+1989,4.0,1.0,2.0,2.0,False,0.4526483886968173,0,0,True,correct
+1990,111.0,12.0,262.0,154.0,False,0.7139212245672546,1,0,False,False positive (false alarm): large and complex but clean
+2000,4.0,1.0,7.0,4.0,False,0.45532006297419286,0,0,True,correct
+2001,8.0,1.0,23.0,15.0,False,0.2553483771274523,0,0,True,correct
+2002,15.0,1.0,65.0,43.0,False,0.2511368696754072,0,0,True,correct
+2003,44.0,2.0,90.0,53.0,False,0.3869208511188342,0,0,True,correct
+2006,50.0,13.0,188.0,100.0,False,0.4150467827999174,0,0,True,correct
+2008,43.0,7.0,126.0,71.0,False,0.5138248262656512,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+2010,51.0,14.0,125.0,73.0,False,0.40182169775595844,0,0,True,correct
+2011,73.0,1.0,0.0,0.0,False,0.6299659740012793,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2019,212.0,40.0,589.0,329.0,False,0.45602009209915234,0,0,True,correct
+2022,279.0,36.0,772.0,459.0,False,0.7709757739493218,1,0,False,False positive (false alarm): large and complex but clean
+2027,82.0,10.0,327.0,188.0,False,0.5959596992637929,1,0,False,False positive (false alarm): large and complex but clean
+2029,130.0,2.0,404.0,211.0,False,0.7047219056515452,1,0,False,False positive (false alarm): other
+2037,57.0,4.0,168.0,87.0,False,0.5823992650929797,1,0,False,False positive (false alarm): other
+2039,48.0,9.0,97.0,63.0,False,0.5256795799295688,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+2040,15.0,6.0,38.0,25.0,False,0.3037825939129659,0,0,True,correct
+2042,73.0,8.0,0.0,0.0,False,0.6356739992697712,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2044,27.0,5.0,86.0,52.0,False,0.33860585653541264,0,0,True,correct
+2050,161.0,34.0,367.0,229.0,False,0.5571719183760985,1,0,False,False positive (false alarm): large and complex but clean
+2054,51.0,14.0,139.0,107.0,False,0.3787216736636528,0,0,True,correct
+2059,167.0,33.0,0.0,0.0,False,0.7969292224291863,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2060,4.0,1.0,8.0,6.0,False,0.43096322908303764,0,0,True,correct
+2064,13.0,1.0,27.0,17.0,False,0.29703346705332234,0,0,True,correct
+2066,20.0,2.0,47.0,32.0,False,0.4658329825272186,0,0,True,correct
+2072,92.0,2.0,676.0,423.0,False,0.6623904428036924,1,0,False,False positive (false alarm): other
+2081,19.0,2.0,37.0,20.0,False,0.40051454172097795,0,0,True,correct
+2086,20.0,2.0,59.0,36.0,False,0.2659100408663787,0,0,True,correct
+2100,114.0,26.0,234.0,146.0,False,0.6651082970963645,1,0,False,False positive (false alarm): large and complex but clean
+2105,73.0,8.0,0.0,0.0,False,0.6262033825618818,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2122,44.0,3.0,147.0,78.0,False,0.5191772598378624,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+2125,4.0,1.0,11.0,6.0,False,0.3568440772882406,0,0,True,correct
+2128,12.0,2.0,0.0,0.0,False,0.4922149988169359,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2143,68.0,15.0,190.0,117.0,False,0.5249151195732435,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+2148,5.0,1.0,13.0,8.0,False,0.34629454023719536,0,0,True,correct
+2150,37.0,13.0,108.0,60.0,False,0.532915734744951,1,0,False,False positive (false alarm): other
+2153,50.0,7.0,0.0,0.0,False,0.6005101823116843,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2163,7.0,2.0,15.0,10.0,False,0.266841845877565,0,0,True,correct
+2164,61.0,7.0,0.0,0.0,False,0.5997788512058576,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2167,37.0,3.0,127.0,82.0,False,0.47272253818640597,0,0,True,correct
+2170,13.0,3.0,32.0,20.0,False,0.35319558335582846,0,0,True,correct
+2186,31.0,4.0,80.0,44.0,False,0.35671672840538193,0,0,True,correct
+2194,15.0,3.0,34.0,21.0,False,0.3651435998160438,0,0,True,correct
+2198,10.0,2.0,17.0,11.0,False,0.30607603043330217,0,0,True,correct
+2200,114.0,15.0,364.0,198.0,False,0.6792968286709579,1,0,False,False positive (false alarm): large and complex but clean
+2202,36.0,4.0,106.0,58.0,False,0.4497593075298731,0,0,True,correct
+2204,5.0,1.0,0.0,0.0,False,0.47069450211645325,0,0,True,correct
+2207,16.0,2.0,56.0,34.0,False,0.47069997095344945,0,0,True,correct
+2215,67.0,7.0,0.0,0.0,False,0.6461317057585452,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2226,50.0,2.0,133.0,85.0,False,0.5860049433241595,1,0,False,False positive (false alarm): other
+2231,37.0,6.0,76.0,42.0,False,0.42980368045971573,0,0,True,correct
+2232,8.0,3.0,23.0,13.0,False,0.30769831616589954,0,0,True,correct
+2239,4.0,1.0,9.0,6.0,False,0.3331770516080479,0,0,True,correct
+2240,9.0,2.0,34.0,20.0,False,0.23829125010103414,0,0,True,correct
+2264,12.0,4.0,40.0,25.0,False,0.23453245068337256,0,0,True,correct
+2265,11.0,2.0,32.0,20.0,False,0.33793022799293126,0,0,True,correct
+2267,28.0,6.0,0.0,0.0,False,0.46773135886376144,0,0,True,correct
+2269,14.0,3.0,0.0,0.0,False,0.4049018081820801,0,0,True,correct
+2273,10.0,2.0,37.0,22.0,False,0.3375085071525574,0,0,True,correct
+2278,28.0,3.0,0.0,0.0,False,0.43965953407664665,0,0,True,correct
+2279,37.0,4.0,170.0,94.0,False,0.5343883175021952,1,0,False,False positive (false alarm): other
+2289,16.0,3.0,35.0,19.0,False,0.41120076190418536,0,0,True,correct
+2295,39.0,4.0,116.0,65.0,False,0.45868085689552696,0,0,True,correct
+2299,17.0,3.0,0.0,0.0,False,0.4313880611342588,0,0,True,correct
+2308,37.0,6.0,64.0,45.0,False,0.47425584411288524,0,0,True,correct
+2310,65.0,6.0,112.0,61.0,False,0.449435760289428,0,0,True,correct
+2314,15.0,3.0,32.0,24.0,False,0.38211185190547736,0,0,True,correct
+2319,43.0,11.0,102.0,64.0,False,0.39401938001821435,0,0,True,correct
+2320,119.0,18.0,475.0,265.0,False,0.768940879887793,1,0,False,False positive (false alarm): large and complex but clean
+2323,9.0,2.0,14.0,10.0,False,0.38297714340590583,0,0,True,correct
+2331,146.0,1.0,535.0,302.0,False,0.42436249884808197,0,0,True,correct
+2335,75.0,7.0,235.0,139.0,False,0.6662065154905229,1,0,False,False positive (false alarm): other
+2337,25.0,2.0,48.0,26.0,False,0.5643257260677308,1,0,False,False positive (false alarm): other
+2348,45.0,9.0,0.0,0.0,False,0.584204110318543,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2352,12.0,2.0,29.0,15.0,False,0.30885839257621966,0,0,True,correct
+2353,13.0,1.0,37.0,19.0,False,0.29187453470509633,0,0,True,correct
+2355,26.0,8.0,69.0,44.0,False,0.22416735463215942,0,0,True,correct
+2359,47.0,5.0,113.0,68.0,False,0.5588551377150316,1,0,False,False positive (false alarm): other
+2365,15.0,4.0,0.0,0.0,False,0.3964704158116305,0,0,True,correct
+2373,13.0,4.0,42.0,26.0,False,0.3699724557470082,0,0,True,correct
+2374,12.0,4.0,35.0,27.0,False,0.23214435086598192,0,0,True,correct
+2379,34.0,4.0,60.0,33.0,False,0.3392371447839164,0,0,True,correct
+2389,21.0,3.0,0.0,0.0,False,0.41458982126601374,0,0,True,correct
+2390,27.0,3.0,61.0,36.0,False,0.385853503183237,0,0,True,correct
+2396,20.0,2.0,56.0,31.0,False,0.28489321133991924,0,0,True,correct
+2403,8.0,1.0,13.0,7.0,False,0.5211261186962497,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+2409,25.0,4.0,77.0,47.0,False,0.30611834772129454,0,0,True,correct
+2421,93.0,9.0,154.0,93.0,False,0.5773084413809105,1,0,False,False positive (false alarm): large and complex but clean
+2425,38.0,4.0,136.0,80.0,False,0.36582695712567254,0,0,True,correct
+2428,62.0,8.0,113.0,70.0,False,0.5704789313729219,1,0,False,False positive (false alarm): large and complex but clean
+2431,66.0,9.0,149.0,98.0,False,0.5665432224835748,1,0,False,False positive (false alarm): large and complex but clean
+2440,8.0,2.0,21.0,11.0,False,0.28864098007141314,0,0,True,correct
+2443,39.0,6.0,127.0,77.0,False,0.5173687234261909,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+2450,42.0,4.0,128.0,77.0,False,0.4181335337446249,0,0,True,correct
+2451,43.0,16.0,179.0,111.0,False,0.34320674416917124,0,0,True,correct
+2454,19.0,3.0,56.0,30.0,False,0.39180019021962625,0,0,True,correct
+2477,26.0,2.0,49.0,26.0,False,0.5490510580798056,1,0,False,False positive (false alarm): other
+2479,16.0,1.0,33.0,19.0,False,0.3197477704213383,0,0,True,correct
+2481,56.0,2.0,116.0,61.0,False,0.6683522847520965,1,0,False,False positive (false alarm): other
+2491,48.0,5.0,117.0,63.0,False,0.6045086918391028,1,0,False,False positive (false alarm): other
+2500,18.0,2.0,44.0,26.0,False,0.3248018031456877,0,0,True,correct
+2518,15.0,2.0,45.0,30.0,False,0.3026955645431054,0,0,True,correct
+2519,66.0,7.0,124.0,71.0,False,0.5869247853406308,1,0,False,False positive (false alarm): other
+2525,13.0,2.0,33.0,23.0,False,0.25561095981452414,0,0,True,correct
+2528,5.0,1.0,10.0,7.0,False,0.26193844015939344,0,0,True,correct
+2534,19.0,5.0,50.0,28.0,False,0.2843213735542609,0,0,True,correct
+2539,25.0,3.0,128.0,66.0,False,0.29043060588938985,0,0,True,correct
+2541,40.0,11.0,0.0,0.0,False,0.5241384092276298,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2554,17.0,3.0,34.0,19.0,False,0.3628764309445736,0,0,True,correct
+2557,27.0,4.0,46.0,26.0,False,0.5489623722704476,1,0,False,False positive (false alarm): other
+2559,15.0,2.0,24.0,15.0,False,0.31018059003352355,0,0,True,correct
+2567,4.0,1.0,9.0,6.0,False,0.345144711318838,0,0,True,correct
+2570,57.0,1.0,239.0,144.0,False,0.40450225333276685,0,0,True,correct
+2575,11.0,2.0,17.0,10.0,False,0.38267234440455733,0,0,True,correct
+2580,91.0,15.0,354.0,214.0,False,0.6921439956397586,1,0,False,False positive (false alarm): large and complex but clean
+2582,22.0,4.0,55.0,29.0,False,0.2281063144286765,0,0,True,correct
+2588,23.0,2.0,50.0,29.0,False,0.4147562126029758,0,0,True,correct
+2598,76.0,12.0,317.0,183.0,False,0.6072723728173129,1,0,False,False positive (false alarm): large and complex but clean
+2600,17.0,5.0,65.0,37.0,False,0.28714756357259547,0,0,True,correct
+2603,38.0,4.0,100.0,52.0,False,0.48503476162684894,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+2604,19.0,2.0,52.0,26.0,False,0.5310895990823237,1,0,False,False positive (false alarm): other
+2608,17.0,2.0,30.0,16.0,False,0.35700831211848905,0,0,True,correct
+2611,33.0,6.0,0.0,0.0,False,0.5160774786851551,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2612,57.0,9.0,156.0,89.0,False,0.4582133602949521,0,0,True,correct
+2614,83.0,3.0,222.0,113.0,False,0.5407282326832241,1,0,False,False positive (false alarm): other
+2620,23.0,4.0,50.0,27.0,False,0.28348521264304816,0,0,True,correct
+2621,56.0,9.0,0.0,0.0,False,0.5829316380070723,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2625,11.0,1.0,42.0,23.0,False,0.22220392567154418,0,0,True,correct
+2630,16.0,5.0,44.0,26.0,False,0.32327686433330655,0,0,True,correct
+2649,12.0,4.0,27.0,16.0,False,0.26664482050632865,0,0,True,correct
+2650,17.0,2.0,54.0,36.0,False,0.4234225460694008,0,0,True,correct
+2652,26.0,10.0,79.0,48.0,False,0.3244732188087603,0,0,True,correct
+2663,18.0,7.0,54.0,36.0,False,0.35754896020442717,0,0,True,correct
+2665,15.0,3.0,33.0,20.0,False,0.4045409715279593,0,0,True,correct
+2669,18.0,3.0,45.0,26.0,False,0.2700847274399562,0,0,True,correct
+2671,29.0,5.0,128.0,66.0,False,0.3140879725248691,0,0,True,correct
+2677,42.0,9.0,0.0,0.0,False,0.5833240372466737,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2691,69.0,12.0,237.0,127.0,False,0.5638979204094625,1,0,False,False positive (false alarm): large and complex but clean
+2692,12.0,1.0,51.0,28.0,False,0.2039894846636609,0,0,True,correct
+2697,20.0,3.0,33.0,20.0,False,0.4436350282384074,0,0,True,correct
+2700,4.0,1.0,5.0,3.0,False,0.4534758465770162,0,0,True,correct
+2704,40.0,11.0,53.0,34.0,False,0.4587903973660775,0,0,True,correct
+2709,57.0,10.0,171.0,92.0,False,0.5450669443999836,1,0,False,False positive (false alarm): large and complex but clean
+2716,31.0,7.0,85.0,47.0,False,0.3733711034910998,0,0,True,correct
+2726,34.0,5.0,78.0,47.0,False,0.389442141437501,0,0,True,correct
+2729,17.0,4.0,40.0,25.0,False,0.30086712690174877,0,0,True,correct
+2735,27.0,7.0,52.0,32.0,False,0.3838853636384175,0,0,True,correct
+2739,35.0,12.0,130.0,94.0,False,0.4896542385518155,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+2745,13.0,4.0,26.0,14.0,False,0.2763301300719862,0,0,True,correct
+2746,12.0,3.0,22.0,17.0,False,0.22780952444488842,0,0,True,correct
+2754,21.0,4.0,43.0,23.0,False,0.42019453007211893,0,0,True,correct
+2756,8.0,4.0,24.0,16.0,False,0.26653964128598845,0,0,True,correct
+2779,108.0,16.0,0.0,0.0,False,0.7011019345305259,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2783,69.0,14.0,235.0,126.0,False,0.4854983902779334,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+2802,136.0,13.0,0.0,0.0,False,0.6795002505536207,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2805,204.0,18.0,0.0,0.0,False,0.7943993955551213,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2811,95.0,21.0,409.0,268.0,False,0.6335297969883359,1,0,False,False positive (false alarm): large and complex but clean
+2813,20.0,7.0,69.0,44.0,False,0.3668241772754377,0,0,True,correct
+2816,64.0,1.0,167.0,111.0,False,0.46794366845376417,0,0,True,correct
+2819,11.0,3.0,19.0,11.0,False,0.25959026305776073,0,0,True,correct
+2836,31.0,5.0,56.0,36.0,False,0.376586644471825,0,0,True,correct
+2851,17.0,1.0,63.0,36.0,False,0.23113308530819718,0,0,True,correct
+2854,12.0,1.0,31.0,19.0,False,0.34229747514761794,0,0,True,correct
+2859,13.0,3.0,43.0,29.0,False,0.3425512969002794,0,0,True,correct
+2866,22.0,4.0,64.0,38.0,False,0.3007684235222518,0,0,True,correct
+2867,19.0,4.0,47.0,23.0,False,0.3353543667083384,0,0,True,correct
+2873,22.0,4.0,0.0,0.0,False,0.3829978327137782,0,0,True,correct
+2884,21.0,2.0,25.0,15.0,False,0.3028853974870684,0,0,True,correct
+2885,5.0,1.0,7.0,4.0,False,0.45532006297419286,0,0,True,correct
+2888,30.0,6.0,66.0,37.0,False,0.25884711402282395,0,0,True,correct
+2894,7.0,2.0,14.0,9.0,False,0.2705404341341111,0,0,True,correct
+2898,17.0,2.0,37.0,25.0,False,0.5106668664078684,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+2903,6.0,1.0,8.0,5.0,False,0.45708745289242636,0,0,True,correct
+2906,21.0,3.0,60.0,34.0,False,0.21272124144954835,0,0,True,correct
+2913,18.0,1.0,27.0,16.0,False,0.41497394997777765,0,0,True,correct
+2915,20.0,1.0,29.0,17.0,False,0.3920961283704585,0,0,True,correct
+2934,200.0,26.0,595.0,361.0,False,0.7745408960903708,1,0,False,False positive (false alarm): large and complex but clean
+2949,6.0,1.0,9.0,5.0,False,0.3938409162565469,0,0,True,correct
+2967,45.0,4.0,244.0,132.0,False,0.4241763919781306,0,0,True,correct
+2974,72.0,6.0,104.0,68.0,False,0.4745638343541188,0,0,True,correct
+2977,8.0,3.0,33.0,24.0,False,0.26409348209323297,0,0,True,correct
+2978,5.0,1.0,14.0,11.0,False,0.2675169069163293,0,0,True,correct
+2979,8.0,1.0,17.0,14.0,False,0.2898929141418564,0,0,True,correct
+2982,54.0,9.0,176.0,100.0,False,0.3938851845857805,0,0,True,correct
+2989,33.0,5.0,109.0,63.0,False,0.5105607237360998,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+2993,20.0,3.0,0.0,0.0,False,0.41443174964745466,0,0,True,correct
+2996,63.0,6.0,0.0,0.0,False,0.6336290990496106,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+2998,42.0,8.0,0.0,0.0,False,0.5954063447542143,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3012,107.0,10.0,280.0,168.0,False,0.546531552099522,1,0,False,False positive (false alarm): large and complex but clean
+3013,137.0,31.0,397.0,238.0,False,0.7179230161063317,1,0,False,False positive (false alarm): large and complex but clean
+3015,53.0,13.0,179.0,108.0,False,0.403846518572656,0,0,True,correct
+3020,40.0,5.0,163.0,87.0,False,0.5120564851812026,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3025,32.0,2.0,78.0,42.0,False,0.4071561129420264,0,0,True,correct
+3028,49.0,5.0,105.0,63.0,False,0.5017057568844578,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3029,51.0,5.0,106.0,64.0,False,0.5160674850160389,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3034,5.0,1.0,10.0,6.0,False,0.3260830709063451,0,0,True,correct
+3046,19.0,2.0,77.0,43.0,False,0.37087912708942433,0,0,True,correct
+3052,13.0,1.0,28.0,17.0,False,0.21520766006198588,0,0,True,correct
+3056,69.0,7.0,227.0,128.0,False,0.43282782702332145,0,0,True,correct
+3058,6.0,1.0,19.0,12.0,False,0.29287309350646995,0,0,True,correct
+3059,5.0,1.0,11.0,7.0,False,0.3641727423325787,0,0,True,correct
+3060,15.0,3.0,25.0,16.0,False,0.3356409302333972,0,0,True,correct
+3064,32.0,7.0,86.0,52.0,False,0.27271494244835615,0,0,True,correct
+3069,27.0,5.0,62.0,35.0,False,0.4098176218541237,0,0,True,correct
+3070,32.0,5.0,123.0,66.0,False,0.3615734379039695,0,0,True,correct
+3075,26.0,3.0,160.0,91.0,False,0.422923079557452,0,0,True,correct
+3087,28.0,4.0,72.0,45.0,False,0.48447424140497364,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3096,15.0,2.0,50.0,30.0,False,0.2886868987696594,0,0,True,correct
+3115,30.0,5.0,51.0,28.0,False,0.4897362125434643,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3116,103.0,14.0,283.0,169.0,False,0.6938344088640319,1,0,False,False positive (false alarm): large and complex but clean
+3117,25.0,5.0,65.0,37.0,False,0.3688799547342168,0,0,True,correct
+3123,20.0,7.0,88.0,55.0,False,0.22688464505779168,0,0,True,correct
+3128,107.0,8.0,312.0,162.0,False,0.6275821748287828,1,0,False,False positive (false alarm): large and complex but clean
+3133,15.0,1.0,75.0,44.0,False,0.2237114481985637,0,0,True,correct
+3139,19.0,3.0,58.0,37.0,False,0.3887707100112939,0,0,True,correct
+3144,66.0,10.0,247.0,158.0,False,0.6149100722327963,1,0,False,False positive (false alarm): large and complex but clean
+3157,74.0,1.0,333.0,189.0,False,0.4146797823524972,0,0,True,correct
+3159,69.0,2.0,181.0,93.0,False,0.5828119199427999,1,0,False,False positive (false alarm): other
+3161,12.0,2.0,38.0,20.0,False,0.29462356797662936,0,0,True,correct
+3167,519.0,29.0,2372.0,1269.0,False,0.8180818607249412,1,0,False,False positive (false alarm): large and complex but clean
+3173,192.0,9.0,1296.0,742.0,False,0.7747434273456287,1,0,False,False positive (false alarm): large and complex but clean
+3190,360.0,7.0,1933.0,1050.0,False,0.795141246166392,1,0,False,False positive (false alarm): other
+3192,15.0,2.0,54.0,33.0,False,0.457384580511088,0,0,True,correct
+3194,27.0,1.0,108.0,56.0,False,0.2958314151635755,0,0,True,correct
+3195,52.0,2.0,234.0,130.0,False,0.5131991723467534,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3200,52.0,7.0,211.0,112.0,False,0.3405199604624047,0,0,True,correct
+3212,67.0,6.0,225.0,122.0,False,0.48310440844912383,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3220,36.0,1.0,164.0,84.0,False,0.4108635392852893,0,0,True,correct
+3223,44.0,3.0,180.0,91.0,False,0.5015697611811805,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3225,37.0,4.0,107.0,57.0,False,0.5262752906459442,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3236,24.0,2.0,82.0,43.0,False,0.42888992530063463,0,0,True,correct
+3239,14.0,2.0,37.0,20.0,False,0.4065210653759761,0,0,True,correct
+3240,90.0,2.0,289.0,169.0,False,0.43056463050133503,0,0,True,correct
+3250,82.0,12.0,245.0,134.0,False,0.6175378683106798,1,0,False,False positive (false alarm): large and complex but clean
+3252,11.0,2.0,38.0,20.0,False,0.29439744972466847,0,0,True,correct
+3254,11.0,1.0,30.0,16.0,False,0.24542035047939004,0,0,True,correct
+3263,129.0,1.0,381.0,193.0,False,0.6213688367988915,1,0,False,False positive (false alarm): other
+3264,35.0,1.0,155.0,85.0,False,0.5082459849682699,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3273,52.0,1.0,133.0,67.0,False,0.4851460448208094,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3274,35.0,3.0,0.0,0.0,False,0.532267881243979,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3275,27.0,2.0,125.0,71.0,False,0.37789684496637577,0,0,True,correct
+3280,18.0,1.0,40.0,22.0,False,0.3876350812015798,0,0,True,correct
+3282,140.0,1.0,586.0,302.0,False,0.667153900339701,1,0,False,False positive (false alarm): other
+3283,8.0,1.0,27.0,15.0,False,0.23126586323075837,0,0,True,correct
+3284,75.0,7.0,274.0,143.0,False,0.4816044044994007,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3286,29.0,1.0,121.0,66.0,False,0.28880573503836926,0,0,True,correct
+3297,9.0,2.0,0.0,0.0,False,0.4739506577130087,0,0,True,correct
+3302,27.0,1.0,130.0,84.0,False,0.34274862498472775,0,0,True,correct
+3308,31.0,1.0,111.0,66.0,False,0.36019740405769723,0,0,True,correct
+3316,49.0,2.0,185.0,113.0,False,0.6128847651081532,1,0,False,False positive (false alarm): other
+3319,110.0,5.0,374.0,229.0,False,0.6529518483764645,1,0,False,False positive (false alarm): other
+3321,222.0,6.0,718.0,436.0,False,0.7246301746302738,1,0,False,False positive (false alarm): other
+3324,68.0,3.0,0.0,0.0,False,0.6279036068722699,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3339,12.0,2.0,40.0,16.0,False,0.22769768018768394,0,0,True,correct
+3357,6.0,1.0,14.0,10.0,False,0.21985287817450389,0,0,True,correct
+3367,17.0,2.0,36.0,20.0,False,0.48424627713929236,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3378,8.0,5.0,37.0,23.0,False,0.3582685644074968,0,0,True,correct
+3382,6.0,1.0,14.0,9.0,False,0.2877868753599318,0,0,True,correct
+3383,15.0,1.0,89.0,30.0,False,0.2789800089996662,0,0,True,correct
+3402,100.0,11.0,196.0,110.0,False,0.6598108304252268,1,0,False,False positive (false alarm): large and complex but clean
+3403,7.0,1.0,33.0,20.0,False,0.2591350265446047,0,0,True,correct
+3407,56.0,9.0,189.0,114.0,False,0.4833872313085678,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3409,10.0,1.0,34.0,19.0,False,0.2966697055402242,0,0,True,correct
+3411,5.0,1.0,23.0,14.0,False,0.3149250513990322,0,0,True,correct
+3419,11.0,2.0,0.0,0.0,False,0.48959038874108085,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3422,7.0,1.0,43.0,28.0,False,0.22405886196812122,0,0,True,correct
+3430,41.0,6.0,163.0,102.0,False,0.5282467939537409,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3431,23.0,5.0,101.0,63.0,False,0.346334085603192,0,0,True,correct
+3439,3.0,1.0,8.0,5.0,False,0.40382152841179625,0,0,True,correct
+3442,30.0,1.0,396.0,270.0,False,0.3832890210759295,0,0,True,correct
+3443,9.0,1.0,16.0,12.0,False,0.2269659092670088,0,0,True,correct
+3456,5.0,1.0,7.0,4.0,False,0.46327614540776446,0,0,True,correct
+3464,47.0,7.0,166.0,97.0,False,0.5083115003014641,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3468,21.0,2.0,53.0,33.0,False,0.29106562716007117,0,0,True,correct
+3470,7.0,3.0,21.0,14.0,False,0.24133651887740096,0,0,True,correct
+3477,92.0,5.0,0.0,0.0,False,0.6511098930194108,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3481,133.0,17.0,639.0,373.0,False,0.7606047779795821,1,0,False,False positive (false alarm): large and complex but clean
+3483,23.0,4.0,60.0,36.0,False,0.30249871717168286,0,0,True,correct
+3487,30.0,9.0,137.0,79.0,False,0.4259316883469585,0,0,True,correct
+3494,39.0,6.0,0.0,0.0,False,0.5574101280878015,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3496,12.0,2.0,20.0,11.0,False,0.36376677737413243,0,0,True,correct
+3497,35.0,2.0,82.0,46.0,False,0.5730228015511445,1,0,False,False positive (false alarm): other
+3502,8.0,3.0,29.0,15.0,False,0.38430875617370935,0,0,True,correct
+3506,44.0,7.0,103.0,62.0,False,0.6595781412585311,1,0,False,False positive (false alarm): other
+3510,26.0,1.0,68.0,34.0,False,0.36715885238123797,0,0,True,correct
+3516,21.0,2.0,79.0,47.0,False,0.2729140224462475,0,0,True,correct
+3518,32.0,3.0,89.0,52.0,False,0.5173532794370225,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3529,8.0,1.0,13.0,7.0,False,0.3449751678862658,0,0,True,correct
+3530,5.0,1.0,7.0,4.0,False,0.4356292318633071,0,0,True,correct
+3532,43.0,5.0,99.0,59.0,False,0.35460800648388796,0,0,True,correct
+3533,6.0,1.0,22.0,12.0,False,0.27599113787236007,0,0,True,correct
+3534,30.0,2.0,0.0,0.0,False,0.5142209414360108,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3544,18.0,5.0,0.0,0.0,False,0.4017661373854099,0,0,True,correct
+3550,22.0,2.0,60.0,38.0,False,0.4992233617069162,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3555,25.0,3.0,93.0,50.0,False,0.4717341014149105,0,0,True,correct
+3558,22.0,3.0,63.0,35.0,False,0.31998309655134954,0,0,True,correct
+3585,15.0,4.0,62.0,33.0,False,0.2228396678838929,0,0,True,correct
+3601,31.0,4.0,97.0,61.0,False,0.4037897100620246,0,0,True,correct
+3602,32.0,4.0,82.0,51.0,False,0.47628600657673126,0,0,True,correct
+3608,13.0,2.0,24.0,14.0,False,0.2606927429141492,0,0,True,correct
+3613,7.0,2.0,12.0,7.0,False,0.36459113622296707,0,0,True,correct
+3617,24.0,8.0,39.0,24.0,False,0.24979753388108752,0,0,True,correct
+3622,9.0,2.0,24.0,13.0,False,0.3086531220217812,0,0,True,correct
+3629,96.0,3.0,623.0,362.0,False,0.38892275662932163,0,0,True,correct
+3630,12.0,4.0,60.0,31.0,False,0.3557919007381124,0,0,True,correct
+3642,36.0,7.0,63.0,39.0,False,0.5201691986412655,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3644,8.0,1.0,22.0,16.0,False,0.2644637646626652,0,0,True,correct
+3647,12.0,2.0,37.0,27.0,False,0.3046514411567823,0,0,True,correct
+3648,48.0,3.0,350.0,227.0,False,0.439472104117122,0,0,True,correct
+3654,5.0,3.0,16.0,10.0,False,0.25101839222891187,0,0,True,correct
+3655,60.0,21.0,207.0,121.0,False,0.4417333705131333,0,0,True,correct
+3656,36.0,4.0,47.0,31.0,False,0.5934740414330311,1,0,False,False positive (false alarm): other
+3662,12.0,2.0,25.0,16.0,False,0.3150167858506128,0,0,True,correct
+3666,11.0,2.0,34.0,19.0,False,0.3028553389198925,0,0,True,correct
+3668,34.0,3.0,47.0,31.0,False,0.5440978792345873,1,0,False,False positive (false alarm): other
+3670,123.0,20.0,397.0,268.0,False,0.7496670704134754,1,0,False,False positive (false alarm): large and complex but clean
+3674,5.0,1.0,4.0,3.0,False,0.4456932608138788,0,0,True,correct
+3675,96.0,12.0,282.0,170.0,False,0.679264672456579,1,0,False,False positive (false alarm): large and complex but clean
+3680,74.0,8.0,155.0,96.0,False,0.6542441543343583,1,0,False,False positive (false alarm): large and complex but clean
+3687,58.0,10.0,98.0,65.0,False,0.4687689626353659,0,0,True,correct
+3689,28.0,3.0,59.0,31.0,False,0.42023638328083374,0,0,True,correct
+3696,158.0,21.0,328.0,207.0,False,0.7426613649360058,1,0,False,False positive (false alarm): large and complex but clean
+3707,148.0,30.0,404.0,256.0,False,0.7437682543559512,1,0,False,False positive (false alarm): large and complex but clean
+3708,15.0,2.0,29.0,18.0,False,0.2820180152076735,0,0,True,correct
+3709,88.0,13.0,353.0,193.0,False,0.5219434823030248,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3710,67.0,11.0,237.0,129.0,False,0.34307634012608557,0,0,True,correct
+3714,9.0,1.0,35.0,22.0,False,0.24610940576880183,0,0,True,correct
+3722,87.0,6.0,572.0,361.0,False,0.4302658799148286,0,0,True,correct
+3732,193.0,14.0,1069.0,599.0,False,0.39553372643339574,0,0,True,correct
+3740,55.0,10.0,230.0,129.0,False,0.430226495814063,0,0,True,correct
+3743,411.0,5.0,1584.0,865.0,False,0.746256791281229,1,0,False,False positive (false alarm): other
+3757,54.0,10.0,426.0,276.0,False,0.39843383416557787,0,0,True,correct
+3761,86.0,11.0,231.0,130.0,False,0.6291389647815417,1,0,False,False positive (false alarm): large and complex but clean
+3762,15.0,1.0,45.0,25.0,False,0.31051395826136424,0,0,True,correct
+3763,9.0,1.0,27.0,16.0,False,0.23652323909280687,0,0,True,correct
+3766,22.0,1.0,89.0,49.0,False,0.30857849091528394,0,0,True,correct
+3767,26.0,3.0,76.0,44.0,False,0.3486896634071696,0,0,True,correct
+3772,16.0,2.0,77.0,41.0,False,0.3119902785377453,0,0,True,correct
+3776,15.0,2.0,39.0,24.0,False,0.36507515010338826,0,0,True,correct
+3778,13.0,2.0,33.0,18.0,False,0.3648054880553544,0,0,True,correct
+3786,6.0,1.0,15.0,8.0,False,0.4071423476042228,0,0,True,correct
+3788,31.0,6.0,137.0,81.0,False,0.4093769383495408,0,0,True,correct
+3789,8.0,2.0,10.0,6.0,False,0.359115275950465,0,0,True,correct
+3797,20.0,3.0,99.0,66.0,False,0.3964824218811482,0,0,True,correct
+3803,20.0,1.0,0.0,0.0,False,0.5281198523363568,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3804,18.0,1.0,0.0,0.0,False,0.5300723280121192,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3812,24.0,2.0,50.0,32.0,False,0.5058288929310367,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3816,17.0,1.0,55.0,26.0,False,0.3107260129876977,0,0,True,correct
+3817,20.0,6.0,57.0,38.0,False,0.2683471572410367,0,0,True,correct
+3824,20.0,4.0,66.0,41.0,False,0.285658234989791,0,0,True,correct
+3830,72.0,5.0,269.0,176.0,False,0.5563050728881925,1,0,False,False positive (false alarm): other
+3831,3.0,1.0,1.0,1.0,False,0.4686665044058281,0,0,True,correct
+3856,11.0,3.0,42.0,26.0,False,0.2551145292956652,0,0,True,correct
+3859,12.0,3.0,21.0,13.0,False,0.26171058895507193,0,0,True,correct
+3860,59.0,11.0,149.0,92.0,False,0.45638660365230455,0,0,True,correct
+3865,9.0,2.0,23.0,12.0,False,0.24494384843047295,0,0,True,correct
+3869,33.0,3.0,114.0,64.0,False,0.4835470461492415,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3872,30.0,8.0,127.0,74.0,False,0.410684296015262,0,0,True,correct
+3877,25.0,3.0,102.0,64.0,False,0.37555114488471847,0,0,True,correct
+3879,7.0,2.0,19.0,14.0,False,0.22956374026669132,0,0,True,correct
+3880,7.0,2.0,15.0,11.0,False,0.23623726671875703,0,0,True,correct
+3881,43.0,15.0,134.0,70.0,False,0.303853056826442,0,0,True,correct
+3883,14.0,2.0,49.0,30.0,False,0.4207599767329079,0,0,True,correct
+3891,26.0,6.0,0.0,0.0,False,0.4203724053449674,0,0,True,correct
+3894,46.0,10.0,132.0,84.0,False,0.5122604732480481,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+3901,20.0,2.0,0.0,0.0,False,0.5223721624777719,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3902,23.0,3.0,0.0,0.0,False,0.4159795484228833,0,0,True,correct
+3907,29.0,4.0,0.0,0.0,False,0.42582198430410195,0,0,True,correct
+3909,21.0,5.0,0.0,0.0,False,0.42129522820463744,0,0,True,correct
+3916,153.0,39.0,0.0,0.0,False,0.7956459295841621,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3918,153.0,36.0,0.0,0.0,False,0.7956459295841621,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3921,42.0,8.0,0.0,0.0,False,0.5951213781188245,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3924,47.0,8.0,0.0,0.0,False,0.5850783306729497,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3928,55.0,4.0,0.0,0.0,False,0.5974349204448665,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3933,53.0,4.0,0.0,0.0,False,0.5974349204448665,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3936,24.0,4.0,0.0,0.0,False,0.3885200332711041,0,0,True,correct
+3942,48.0,6.0,0.0,0.0,False,0.6026269238604475,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+3945,111.0,22.0,229.0,140.0,False,0.7339713889111319,1,0,False,False positive (false alarm): large and complex but clean
+3957,30.0,3.0,114.0,61.0,False,0.4131179751937515,0,0,True,correct
+3958,27.0,3.0,98.0,53.0,False,0.3603541727186993,0,0,True,correct
+3959,7.0,17.0,0.0,0.0,False,0.4271240139392202,0,0,True,correct
+3960,8.0,17.0,630.0,601.0,False,0.3348331950441677,0,0,True,correct
+3970,19.0,13.0,0.0,0.0,False,0.46267311588087817,0,0,True,correct
+3974,5.0,1.0,7.0,5.0,False,0.45532006297419286,0,0,True,correct
+3978,89.0,5.0,183.0,111.0,False,0.5679653212441227,1,0,False,False positive (false alarm): other
+3979,15.0,2.0,37.0,24.0,False,0.26753588551234336,0,0,True,correct
+3980,9.0,1.0,15.0,11.0,False,0.2467658237705628,0,0,True,correct
+3983,44.0,5.0,115.0,73.0,False,0.4759307395797933,0,0,True,correct
+3985,76.0,6.0,245.0,143.0,False,0.6405227758678085,1,0,False,False positive (false alarm): other
+3998,8.0,2.0,18.0,11.0,False,0.3385638439404681,0,0,True,correct
+4003,88.0,14.0,235.0,130.0,False,0.661435926552697,1,0,False,False positive (false alarm): large and complex but clean
+4005,14.0,2.0,23.0,14.0,False,0.2799683014985721,0,0,True,correct
+4021,13.0,2.0,46.0,28.0,False,0.3837924209300922,0,0,True,correct
+4026,59.0,4.0,260.0,155.0,False,0.4934407893530515,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4029,88.0,6.0,410.0,228.0,False,0.6372402792540703,1,0,False,False positive (false alarm): other
+4034,26.0,2.0,142.0,84.0,False,0.5049795517607735,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4035,15.0,2.0,46.0,27.0,False,0.3137027440008638,0,0,True,correct
+4040,87.0,13.0,146.0,94.0,False,0.6042434246197368,1,0,False,False positive (false alarm): large and complex but clean
+4047,28.0,6.0,71.0,39.0,False,0.32022087995861515,0,0,True,correct
+4048,51.0,5.0,211.0,133.0,False,0.501902422794328,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4049,36.0,3.0,119.0,69.0,False,0.4401773277515769,0,0,True,correct
+4059,66.0,10.0,258.0,166.0,False,0.528270105618961,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4061,14.0,1.0,18.0,13.0,False,0.3073155901683154,0,0,True,correct
+4064,79.0,11.0,125.0,86.0,False,0.5697029522008886,1,0,False,False positive (false alarm): large and complex but clean
+4066,34.0,2.0,52.0,32.0,False,0.510091225151833,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4070,42.0,1.0,192.0,115.0,False,0.44205022059378585,0,0,True,correct
+4074,18.0,1.0,47.0,28.0,False,0.32357231775586687,0,0,True,correct
+4075,53.0,5.0,140.0,79.0,False,0.5005063001988468,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4079,12.0,1.0,37.0,21.0,False,0.29012460847933774,0,0,True,correct
+4101,36.0,5.0,62.0,41.0,False,0.5594263548771992,1,0,False,False positive (false alarm): other
+4104,33.0,2.0,102.0,65.0,False,0.5873921543686234,1,0,False,False positive (false alarm): other
+4110,59.0,3.0,99.0,63.0,False,0.37222708574068786,0,0,True,correct
+4111,34.0,3.0,87.0,53.0,False,0.33148673460624145,0,0,True,correct
+4112,14.0,1.0,34.0,17.0,False,0.32236947188552056,0,0,True,correct
+4114,46.0,10.0,125.0,71.0,False,0.4108806931436703,0,0,True,correct
+4117,40.0,12.0,172.0,97.0,False,0.5008468615974971,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4119,24.0,4.0,68.0,44.0,False,0.3741395657029494,0,0,True,correct
+4127,19.0,5.0,0.0,0.0,False,0.40034510685489283,0,0,True,correct
+4130,27.0,4.0,60.0,38.0,False,0.31360760491681694,0,0,True,correct
+4134,9.0,5.0,0.0,0.0,False,0.41553982950714075,0,0,True,correct
+4136,10.0,5.0,0.0,0.0,False,0.4153786426258137,0,0,True,correct
+4146,30.0,8.0,86.0,50.0,False,0.26821041382153177,0,0,True,correct
+4160,51.0,6.0,153.0,94.0,False,0.5314499164290555,1,0,False,False positive (false alarm): other
+4170,38.0,9.0,98.0,57.0,False,0.39792695394210453,0,0,True,correct
+4175,42.0,7.0,0.0,0.0,False,0.5994884565476005,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4181,20.0,5.0,52.0,33.0,False,0.29030274163261777,0,0,True,correct
+4182,17.0,5.0,52.0,33.0,False,0.2713192963554495,0,0,True,correct
+4185,42.0,7.0,0.0,0.0,False,0.6055135210375406,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4187,155.0,18.0,357.0,198.0,False,0.7704109834314373,1,0,False,False positive (false alarm): large and complex but clean
+4190,30.0,9.0,93.0,58.0,False,0.238949259607005,0,0,True,correct
+4191,25.0,7.0,0.0,0.0,False,0.41693878007542534,0,0,True,correct
+4197,19.0,8.0,65.0,41.0,False,0.36520137403500685,0,0,True,correct
+4207,16.0,4.0,0.0,0.0,False,0.3964704158116305,0,0,True,correct
+4221,76.0,4.0,0.0,0.0,False,0.6463209988536429,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4224,19.0,16.0,0.0,0.0,False,0.4723766691431086,0,0,True,correct
+4225,13.0,2.0,24.0,14.0,False,0.2920667248346236,0,0,True,correct
+4228,13.0,4.0,35.0,22.0,False,0.2567319268779171,0,0,True,correct
+4229,77.0,3.0,151.0,86.0,False,0.6283025066161162,1,0,False,False positive (false alarm): other
+4230,22.0,6.0,78.0,48.0,False,0.28573853264495974,0,0,True,correct
+4241,19.0,3.0,34.0,22.0,False,0.30636904493245454,0,0,True,correct
+4243,28.0,13.0,0.0,0.0,False,0.42140894568682985,0,0,True,correct
+4246,109.0,12.0,0.0,0.0,False,0.6626196046688605,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4248,36.0,7.0,124.0,72.0,False,0.5142464691160317,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4250,65.0,29.0,791.0,539.0,False,0.35183753719556055,0,0,True,correct
+4259,26.0,3.0,56.0,34.0,False,0.4173397549608062,0,0,True,correct
+4264,16.0,2.0,29.0,21.0,False,0.3491076571189934,0,0,True,correct
+4271,12.0,2.0,23.0,14.0,False,0.4203967590990778,0,0,True,correct
+4276,29.0,1.0,73.0,40.0,False,0.28708694262968454,0,0,True,correct
+4280,51.0,5.0,98.0,62.0,False,0.6443387776985536,1,0,False,False positive (false alarm): other
+4281,99.0,15.0,326.0,202.0,False,0.7300051147080915,1,0,False,False positive (false alarm): large and complex but clean
+4286,19.0,3.0,40.0,24.0,False,0.266863768881158,0,0,True,correct
+4297,17.0,3.0,36.0,23.0,False,0.48597566435900813,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4299,11.0,1.0,14.0,10.0,False,0.4095979045115594,0,0,True,correct
+4308,38.0,10.0,121.0,63.0,False,0.3719361132540208,0,0,True,correct
+4317,4.0,1.0,13.0,9.0,False,0.3025899510887744,0,0,True,correct
+4320,26.0,4.0,53.0,33.0,False,0.2996603855469627,0,0,True,correct
+4321,20.0,7.0,76.0,50.0,False,0.28745820749948725,0,0,True,correct
+4322,33.0,9.0,98.0,58.0,False,0.39794623594139356,0,0,True,correct
+4325,7.0,1.0,14.0,7.0,False,0.3565683998883596,0,0,True,correct
+4336,22.0,11.0,85.0,46.0,False,0.3855731144140963,0,0,True,correct
+4346,29.0,5.0,51.0,29.0,False,0.5158887630797315,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4348,14.0,4.0,58.0,33.0,False,0.20527931809912453,0,0,True,correct
+4354,32.0,5.0,119.0,78.0,False,0.48079994026386136,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4356,17.0,3.0,44.0,30.0,False,0.49522955189460016,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4358,14.0,2.0,50.0,33.0,False,0.3132651182810712,0,0,True,correct
+4363,18.0,4.0,72.0,48.0,False,0.29325434905901626,0,0,True,correct
+4366,17.0,2.0,25.0,14.0,False,0.3896636684763436,0,0,True,correct
+4369,15.0,2.0,71.0,46.0,False,0.21821266832674682,0,0,True,correct
+4371,21.0,5.0,80.0,53.0,False,0.3245471481732564,0,0,True,correct
+4373,29.0,13.0,0.0,0.0,False,0.44337668037171474,0,0,True,correct
+4376,12.0,2.0,65.0,34.0,False,0.2104574559476918,0,0,True,correct
+4399,81.0,5.0,0.0,0.0,False,0.6353021525155764,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4411,43.0,6.0,0.0,0.0,False,0.6144593746063696,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4412,20.0,5.0,0.0,0.0,False,0.41667127702516527,0,0,True,correct
+4415,75.0,4.0,0.0,0.0,False,0.631490991768627,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4418,106.0,11.0,0.0,0.0,False,0.6596675486160446,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4421,84.0,16.0,0.0,0.0,False,0.6865059401007994,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4424,104.0,11.0,0.0,0.0,False,0.6551309267899486,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4428,133.0,7.0,0.0,0.0,False,0.6891214287227383,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4431,333.0,53.0,0.0,0.0,False,0.7765535891657771,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4439,28.0,4.0,73.0,40.0,False,0.3238911615592115,0,0,True,correct
+4447,57.0,14.0,0.0,0.0,False,0.5496427075587934,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4448,52.0,11.0,0.0,0.0,False,0.5635979072627574,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4459,61.0,11.0,137.0,101.0,False,0.406360961082828,0,0,True,correct
+4460,18.0,4.0,54.0,31.0,False,0.2233045973023904,0,0,True,correct
+4463,15.0,4.0,28.0,19.0,False,0.3784011868364456,0,0,True,correct
+4465,78.0,7.0,297.0,177.0,False,0.5523813547070315,1,0,False,False positive (false alarm): other
+4472,14.0,3.0,29.0,19.0,False,0.2077763993066608,0,0,True,correct
+4483,17.0,2.0,0.0,0.0,False,0.5162482740818778,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4490,10.0,5.0,62.0,39.0,False,0.234562841846165,0,0,True,correct
+4491,10.0,7.0,0.0,0.0,False,0.4141453402450596,0,0,True,correct
+4494,4.0,2.0,14.0,10.0,False,0.23096255555015802,0,0,True,correct
+4496,24.0,28.0,0.0,0.0,False,0.47700382073833114,0,0,True,correct
+4499,26.0,4.0,50.0,30.0,False,0.5332700537281064,1,0,False,False positive (false alarm): other
+4500,15.0,3.0,24.0,15.0,False,0.3858724013885428,0,0,True,correct
+4501,24.0,4.0,48.0,30.0,False,0.4507316897577919,0,0,True,correct
+4506,30.0,7.0,77.0,47.0,False,0.24388885743460004,0,0,True,correct
+4514,15.0,4.0,30.0,18.0,False,0.3402505371169605,0,0,True,correct
+4521,28.0,1.0,0.0,0.0,False,0.5330755179177126,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4523,11.0,4.0,0.0,0.0,False,0.3949907984353724,0,0,True,correct
+4539,23.0,4.0,57.0,34.0,False,0.33589924692517853,0,0,True,correct
+4554,23.0,3.0,125.0,67.0,False,0.3620812090956214,0,0,True,correct
+4555,14.0,3.0,31.0,19.0,False,0.2571684391427624,0,0,True,correct
+4559,16.0,2.0,23.0,14.0,False,0.43671193363078065,0,0,True,correct
+4561,11.0,2.0,23.0,15.0,False,0.29936294005091774,0,0,True,correct
+4566,21.0,7.0,56.0,38.0,False,0.28625158908778225,0,0,True,correct
+4567,80.0,8.0,246.0,149.0,False,0.6728949815024666,1,0,False,False positive (false alarm): large and complex but clean
+4569,25.0,4.0,70.0,45.0,False,0.24905907267077698,0,0,True,correct
+4571,16.0,4.0,42.0,26.0,False,0.26545188907472067,0,0,True,correct
+4576,19.0,4.0,45.0,31.0,False,0.3301864680244776,0,0,True,correct
+4577,62.0,11.0,119.0,79.0,False,0.5563764504359694,1,0,False,False positive (false alarm): large and complex but clean
+4582,15.0,5.0,0.0,0.0,False,0.39313851145993434,0,0,True,correct
+4587,23.0,3.0,34.0,22.0,False,0.27588062346190045,0,0,True,correct
+4590,16.0,3.0,38.0,22.0,False,0.3747727440129331,0,0,True,correct
+4592,14.0,13.0,0.0,0.0,False,0.44830739437215134,0,0,True,correct
+4593,18.0,2.0,42.0,27.0,False,0.41223677723283497,0,0,True,correct
+4595,4.0,1.0,12.0,7.0,False,0.34901192261448233,0,0,True,correct
+4603,17.0,5.0,0.0,0.0,False,0.40293968800159874,0,0,True,correct
+4604,14.0,2.0,44.0,27.0,False,0.38209983186378005,0,0,True,correct
+4607,19.0,1.0,80.0,53.0,False,0.3295947455965038,0,0,True,correct
+4616,51.0,7.0,111.0,67.0,False,0.5486363550658733,1,0,False,False positive (false alarm): other
+4630,21.0,5.0,43.0,33.0,False,0.4055527561254428,0,0,True,correct
+4631,11.0,2.0,13.0,9.0,False,0.3543175829958208,0,0,True,correct
+4639,29.0,8.0,74.0,44.0,False,0.26184830569074985,0,0,True,correct
+4644,5.0,3.0,24.0,15.0,False,0.4104738378823055,0,0,True,correct
+4646,17.0,2.0,27.0,17.0,False,0.33024908267061176,0,0,True,correct
+4656,16.0,8.0,69.0,43.0,False,0.31374348084256576,0,0,True,correct
+4658,27.0,2.0,0.0,0.0,False,0.5295235336518872,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4678,51.0,7.0,150.0,82.0,False,0.43055328351151945,0,0,True,correct
+4681,11.0,2.0,19.0,13.0,False,0.2292633563467338,0,0,True,correct
+4687,193.0,25.0,626.0,365.0,False,0.5962152344195434,1,0,False,False positive (false alarm): large and complex but clean
+4696,74.0,27.0,0.0,0.0,False,0.6830008927313761,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4700,10.0,1.0,19.0,11.0,False,0.2947077058596938,0,0,True,correct
+4710,18.0,3.0,38.0,22.0,False,0.41242081360236804,0,0,True,correct
+4715,8.0,2.0,27.0,17.0,False,0.23932045962119852,0,0,True,correct
+4719,4.0,1.0,18.0,11.0,False,0.27962846038427297,0,0,True,correct
+4722,12.0,2.0,52.0,28.0,False,0.2206867036402798,0,0,True,correct
+4724,48.0,25.0,238.0,132.0,False,0.43536971580833095,0,0,True,correct
+4725,9.0,3.0,23.0,15.0,False,0.21915962979042197,0,0,True,correct
+4728,11.0,2.0,22.0,17.0,False,0.23372688416860823,0,0,True,correct
+4729,9.0,1.0,33.0,22.0,False,0.3533570920202423,0,0,True,correct
+4731,6.0,1.0,7.0,6.0,False,0.40881749265472633,0,0,True,correct
+4737,59.0,8.0,233.0,135.0,False,0.501548488581289,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4738,23.0,6.0,54.0,31.0,False,0.26427739900681513,0,0,True,correct
+4742,20.0,4.0,0.0,0.0,False,0.4096878928243305,0,0,True,correct
+4747,31.0,7.0,60.0,36.0,False,0.22790361619067304,0,0,True,correct
+4750,20.0,5.0,43.0,33.0,False,0.4173902131427928,0,0,True,correct
+4752,15.0,3.0,48.0,32.0,False,0.2885796252438475,0,0,True,correct
+4753,15.0,6.0,45.0,29.0,False,0.290768078421408,0,0,True,correct
+4756,10.0,3.0,0.0,0.0,False,0.392440545250479,0,0,True,correct
+4761,13.0,4.0,28.0,16.0,False,0.263089339449935,0,0,True,correct
+4782,17.0,2.0,43.0,28.0,False,0.29825505705983735,0,0,True,correct
+4785,11.0,1.0,27.0,19.0,False,0.3675300062083935,0,0,True,correct
+4788,44.0,11.0,177.0,103.0,False,0.4158061308826319,0,0,True,correct
+4792,6.0,1.0,25.0,17.0,False,0.2923372250506155,0,0,True,correct
+4793,1.0,1.0,4.0,3.0,False,0.4685884053274342,0,0,True,correct
+4798,13.0,2.0,30.0,17.0,False,0.2459692773124261,0,0,True,correct
+4799,126.0,17.0,529.0,299.0,False,0.6612691603693538,1,0,False,False positive (false alarm): large and complex but clean
+4807,7.0,1.0,5.0,3.0,False,0.4515139582401494,0,0,True,correct
+4809,77.0,9.0,168.0,104.0,False,0.5642329860779951,1,0,False,False positive (false alarm): large and complex but clean
+4817,17.0,2.0,41.0,25.0,False,0.3907855359813022,0,0,True,correct
+4818,38.0,3.0,88.0,50.0,False,0.5828949251334744,1,0,False,False positive (false alarm): other
+4834,22.0,3.0,46.0,28.0,False,0.4807773682205864,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4838,23.0,2.0,42.0,27.0,False,0.43038200464931503,0,0,True,correct
+4841,33.0,5.0,144.0,87.0,False,0.5344366768797164,1,0,False,False positive (false alarm): other
+4842,61.0,7.0,165.0,96.0,False,0.5127446555270966,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4844,5.0,2.0,16.0,9.0,False,0.3591164654147812,0,0,True,correct
+4854,15.0,2.0,28.0,18.0,False,0.3461236142849855,0,0,True,correct
+4857,46.0,6.0,113.0,76.0,False,0.45254828318496976,0,0,True,correct
+4863,51.0,8.0,123.0,70.0,False,0.44120328069630055,0,0,True,correct
+4867,32.0,4.0,63.0,39.0,False,0.27147981999043197,0,0,True,correct
+4872,22.0,3.0,38.0,24.0,False,0.3803009251595768,0,0,True,correct
+4876,32.0,4.0,60.0,38.0,False,0.41641351733154724,0,0,True,correct
+4883,15.0,2.0,43.0,27.0,False,0.39006170522736455,0,0,True,correct
+4886,41.0,5.0,0.0,0.0,False,0.602281196852537,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4887,32.0,4.0,64.0,41.0,False,0.31529774805444605,0,0,True,correct
+4890,50.0,3.0,125.0,77.0,False,0.39419838079383523,0,0,True,correct
+4899,31.0,3.0,82.0,52.0,False,0.34800841951532313,0,0,True,correct
+4908,38.0,2.0,87.0,54.0,False,0.4885115663599882,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+4911,92.0,10.0,288.0,175.0,False,0.6080808117456998,1,0,False,False positive (false alarm): large and complex but clean
+4912,57.0,9.0,190.0,125.0,False,0.6381094804187756,1,0,False,False positive (false alarm): large and complex but clean
+4913,20.0,4.0,67.0,41.0,False,0.25903445951806126,0,0,True,correct
+4917,17.0,2.0,37.0,21.0,False,0.34712520481665804,0,0,True,correct
+4928,35.0,6.0,104.0,60.0,False,0.3184187232571603,0,0,True,correct
+4929,29.0,4.0,89.0,50.0,False,0.28778979131180743,0,0,True,correct
+4934,37.0,5.0,84.0,47.0,False,0.46186836044389074,0,0,True,correct
+4938,4.0,1.0,15.0,12.0,False,0.24202930471879297,0,0,True,correct
+4941,142.0,38.0,447.0,284.0,False,0.5991263444103975,1,0,False,False positive (false alarm): large and complex but clean
+4945,84.0,18.0,267.0,161.0,False,0.593037585076083,1,0,False,False positive (false alarm): large and complex but clean
+4948,149.0,35.0,521.0,306.0,False,0.556316982078312,1,0,False,False positive (false alarm): large and complex but clean
+4952,60.0,25.0,0.0,0.0,False,0.6197060680551586,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+4962,41.0,2.0,149.0,84.0,False,0.5390989465082878,1,0,False,False positive (false alarm): other
+4963,109.0,16.0,368.0,203.0,False,0.6181720195975511,1,0,False,False positive (false alarm): large and complex but clean
+4968,18.0,5.0,41.0,22.0,False,0.36935554558519956,0,0,True,correct
+4976,43.0,11.0,138.0,68.0,False,0.5357668277817372,1,0,False,False positive (false alarm): other
+4977,21.0,2.0,51.0,32.0,False,0.3239822819182971,0,0,True,correct
+4982,66.0,8.0,335.0,204.0,False,0.44140801975469013,0,0,True,correct
+4987,12.0,2.0,47.0,28.0,False,0.3962607575818554,0,0,True,correct
+4992,55.0,1.0,257.0,157.0,False,0.48367683755434204,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+5001,13.0,3.0,0.0,0.0,False,0.40630301166471644,0,0,True,correct
+5008,8.0,3.0,20.0,13.0,False,0.32317307623967584,0,0,True,correct
+5032,26.0,1.0,47.0,28.0,False,0.41755049409670936,0,0,True,correct
+5033,17.0,2.0,82.0,50.0,False,0.24004501163193523,0,0,True,correct
+5035,10.0,2.0,20.0,11.0,False,0.2580494971426668,0,0,True,correct
+5040,6.0,1.0,7.0,5.0,False,0.439058817954082,0,0,True,correct
+5046,7.0,1.0,16.0,10.0,False,0.22434670137361884,0,0,True,correct
+5054,8.0,1.0,8.0,5.0,False,0.42602039108286166,0,0,True,correct
+5055,6.0,2.0,15.0,10.0,False,0.21873985687206515,0,0,True,correct
+5064,272.0,23.0,1118.0,660.0,False,0.5799016766499008,1,0,False,False positive (false alarm): large and complex but clean
+5068,17.0,1.0,53.0,27.0,False,0.23314003030330618,0,0,True,correct
+5078,14.0,2.0,27.0,17.0,False,0.3933051363162146,0,0,True,correct
+5089,16.0,1.0,67.0,48.0,False,0.3546949627309205,0,0,True,correct
+5091,382.0,11.0,1461.0,763.0,False,0.8194526387586439,1,0,False,False positive (false alarm): large and complex but clean
+5110,67.0,3.0,300.0,198.0,False,0.30083171057408115,0,0,True,correct
+5111,8.0,2.0,11.0,7.0,False,0.36856979766545817,0,0,True,correct
+5113,53.0,11.0,170.0,100.0,False,0.45004799684552926,0,0,True,correct
+5116,89.0,17.0,340.0,213.0,False,0.6976070102165742,1,0,False,False positive (false alarm): large and complex but clean
+5117,129.0,23.0,402.0,229.0,False,0.7518382488769,1,0,False,False positive (false alarm): large and complex but clean
+5119,26.0,4.0,33.0,20.0,False,0.29162075063276516,0,0,True,correct
+5122,41.0,7.0,105.0,59.0,False,0.5607510410544861,1,0,False,False positive (false alarm): other
+5124,37.0,4.0,86.0,48.0,False,0.3968496923251255,0,0,True,correct
+5127,50.0,4.0,0.0,0.0,False,0.6076325260237839,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+5129,42.0,7.0,113.0,70.0,False,0.3834587926367512,0,0,True,correct
+5131,18.0,4.0,36.0,23.0,False,0.25751695046497886,0,0,True,correct
+5137,23.0,5.0,55.0,34.0,False,0.33028928369816785,0,0,True,correct
+5139,312.0,62.0,0.0,0.0,False,0.7834755135508399,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+5145,11.0,1.0,48.0,29.0,False,0.23404479772636738,0,0,True,correct
+5161,67.0,6.0,0.0,0.0,False,0.6454448156656359,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+5166,14.0,2.0,21.0,13.0,False,0.3400060719598226,0,0,True,correct
+5168,21.0,4.0,41.0,24.0,False,0.31929006466684223,0,0,True,correct
+5178,15.0,3.0,25.0,15.0,False,0.32475036486257264,0,0,True,correct
+5186,17.0,21.0,202.0,126.0,False,0.39257291312666154,0,0,True,correct
+5187,7.0,4.0,19.0,12.0,False,0.2523741093864493,0,0,True,correct
+5188,13.0,2.0,27.0,17.0,False,0.3492759083939865,0,0,True,correct
+5192,27.0,2.0,0.0,0.0,False,0.5250646634526783,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+5194,11.0,3.0,47.0,29.0,False,0.2803651112913139,0,0,True,correct
+5196,5.0,2.0,15.0,9.0,False,0.372299111341278,0,0,True,correct
+5201,13.0,3.0,26.0,16.0,False,0.23444675464816211,0,0,True,correct
+5213,13.0,4.0,25.0,15.0,False,0.2683086938273976,0,0,True,correct
+5224,34.0,4.0,84.0,53.0,False,0.47490954079179865,0,0,True,correct
+5234,9.0,1.0,13.0,7.0,False,0.4656333949631872,0,0,True,correct
+5245,18.0,2.0,39.0,22.0,False,0.431375448573734,0,0,True,correct
+5246,9.0,2.0,24.0,15.0,False,0.3374121457162169,0,0,True,correct
+5253,22.0,7.0,103.0,59.0,False,0.37371533713118976,0,0,True,correct
+5263,33.0,10.0,142.0,90.0,False,0.44111039297889415,0,0,True,correct
+5265,77.0,14.0,309.0,177.0,False,0.4023248328483073,0,0,True,correct
+5266,13.0,3.0,38.0,21.0,False,0.29230048590250035,0,0,True,correct
+5270,8.0,2.0,26.0,15.0,False,0.31271315184671084,0,0,True,correct
+5274,12.0,1.0,26.0,18.0,False,0.31535459810159555,0,0,True,correct
+5278,45.0,12.0,0.0,0.0,False,0.5750982347784973,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+5280,74.0,16.0,0.0,0.0,False,0.6715370993800329,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+5281,95.0,16.0,276.0,160.0,False,0.7169116192020284,1,0,False,False positive (false alarm): large and complex but clean
+5285,17.0,4.0,31.0,21.0,False,0.3338345173200227,0,0,True,correct
+5295,19.0,2.0,40.0,23.0,False,0.43127746535432876,0,0,True,correct
+5309,50.0,11.0,0.0,0.0,False,0.6087875946231451,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+5312,176.0,24.0,694.0,409.0,False,0.6405847101406517,1,0,False,False positive (false alarm): large and complex but clean
+5320,49.0,9.0,115.0,71.0,False,0.5919113937030327,1,0,False,False positive (false alarm): other
+5327,19.0,3.0,45.0,29.0,False,0.3057460286485773,0,0,True,correct
+5329,51.0,12.0,222.0,126.0,False,0.4387948929325521,0,0,True,correct
+5331,84.0,18.0,355.0,189.0,False,0.5614285957455618,1,0,False,False positive (false alarm): large and complex but clean
+5335,7.0,1.0,13.0,11.0,False,0.31705480718958295,0,0,True,correct
+5337,26.0,9.0,197.0,123.0,False,0.36458438400040066,0,0,True,correct
+5341,15.0,6.0,194.0,149.0,False,0.303465276857113,0,0,True,correct
+5350,22.0,5.0,77.0,40.0,False,0.30753931159951337,0,0,True,correct
+5356,15.0,6.0,197.0,151.0,False,0.3118948362123744,0,0,True,correct
+5357,8.0,1.0,20.0,11.0,False,0.33899130217263224,0,0,True,correct
+5362,12.0,3.0,39.0,25.0,False,0.28511451038523283,0,0,True,correct
+5369,9.0,1.0,17.0,9.0,False,0.49044253633183993,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+5373,41.0,5.0,57.0,38.0,False,0.6216351788639088,1,0,False,False positive (false alarm): other
+5375,9.0,1.0,16.0,10.0,False,0.3694509359135113,0,0,True,correct
+5378,30.0,2.0,45.0,25.0,False,0.6056502012339704,1,0,False,False positive (false alarm): other
+5379,35.0,3.0,67.0,42.0,False,0.4902351164069601,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+5387,20.0,5.0,66.0,37.0,False,0.24622351412170368,0,0,True,correct
+5388,11.0,1.0,23.0,14.0,False,0.2887454170593153,0,0,True,correct
+5391,23.0,10.0,113.0,77.0,False,0.45579877295214427,0,0,True,correct
+5392,23.0,10.0,111.0,76.0,False,0.45753246944023757,0,0,True,correct
+5394,18.0,3.0,48.0,31.0,False,0.2437024534121308,0,0,True,correct
+5397,35.0,10.0,53.0,33.0,False,0.5496638992793285,1,0,False,False positive (false alarm): other
+5398,35.0,10.0,55.0,35.0,False,0.5524319320846068,1,0,False,False positive (false alarm): other
+5400,45.0,11.0,131.0,84.0,False,0.394315090978948,0,0,True,correct
+5414,22.0,2.0,49.0,30.0,False,0.3562380158581401,0,0,True,correct
+5416,34.0,7.0,135.0,84.0,False,0.5251796825188458,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+5427,48.0,14.0,0.0,0.0,False,0.5544244797888941,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+5429,29.0,8.0,113.0,64.0,False,0.4989951972868456,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+5430,52.0,13.0,191.0,111.0,False,0.44671924505107197,0,0,True,correct
+5440,26.0,3.0,68.0,42.0,False,0.23545991460567092,0,0,True,correct
+5441,5.0,1.0,11.0,8.0,False,0.335439473225806,0,0,True,correct
+5442,97.0,13.0,228.0,130.0,False,0.4320663698801136,0,0,True,correct
+5443,39.0,6.0,63.0,36.0,False,0.5276039625554234,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+5444,15.0,2.0,57.0,36.0,False,0.2758834203372025,0,0,True,correct
+5447,58.0,3.0,164.0,105.0,False,0.6207814091307519,1,0,False,False positive (false alarm): other
+5449,49.0,6.0,93.0,53.0,False,0.5449481652877521,1,0,False,False positive (false alarm): other
+5450,86.0,32.0,431.0,282.0,False,0.6663811230793715,1,0,False,False positive (false alarm): large and complex but clean
+5452,29.0,3.0,71.0,42.0,False,0.3850911774764387,0,0,True,correct
+5458,23.0,5.0,65.0,49.0,False,0.23656570123818768,0,0,True,correct
+5460,19.0,4.0,53.0,32.0,False,0.246064229787861,0,0,True,correct
+5461,19.0,1.0,56.0,38.0,False,0.2680022747222212,0,0,True,correct
+5462,56.0,10.0,181.0,111.0,False,0.45760039249231044,0,0,True,correct
+5463,40.0,6.0,94.0,60.0,False,0.4155068491583351,0,0,True,correct
+5465,21.0,3.0,39.0,27.0,False,0.5620456939854512,1,0,False,False positive (false alarm): other
+5466,24.0,2.0,31.0,21.0,False,0.46967410728227105,0,0,True,correct
+5473,9.0,3.0,34.0,19.0,False,0.33035041144506266,0,0,True,correct
+5487,36.0,19.0,118.0,69.0,False,0.43641153996300763,0,0,True,correct
+5488,120.0,29.0,471.0,263.0,False,0.7019116364482022,1,0,False,False positive (false alarm): large and complex but clean
+5501,45.0,5.0,126.0,76.0,False,0.5262672184413295,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+5511,35.0,9.0,197.0,117.0,False,0.4384858318086484,0,0,True,correct
+5527,79.0,10.0,133.0,79.0,False,0.46099913813434595,0,0,True,correct
+5528,17.0,2.0,52.0,33.0,False,0.35222258246644655,0,0,True,correct
+5531,14.0,2.0,41.0,27.0,False,0.27668289831264187,0,0,True,correct
+5547,27.0,6.0,46.0,30.0,False,0.4163182533806164,0,0,True,correct
+5560,25.0,5.0,56.0,33.0,False,0.32348839918926137,0,0,True,correct
+5561,24.0,7.0,54.0,30.0,False,0.35832695335764325,0,0,True,correct
+5575,21.0,3.0,58.0,32.0,False,0.3571973939554147,0,0,True,correct
+5579,14.0,2.0,39.0,21.0,False,0.43181667358465076,0,0,True,correct
+5587,6.0,1.0,12.0,7.0,False,0.3611103210535635,0,0,True,correct
+5588,15.0,1.0,36.0,19.0,False,0.3442298613380597,0,0,True,correct
+5589,15.0,1.0,36.0,19.0,False,0.3439644587228455,0,0,True,correct
+5602,27.0,2.0,77.0,39.0,False,0.3896933057005182,0,0,True,correct
+5606,7.0,1.0,23.0,13.0,False,0.27062995263590117,0,0,True,correct
+5610,6.0,1.0,21.0,11.0,False,0.29553140788045956,0,0,True,correct
+5613,6.0,1.0,21.0,11.0,False,0.30894958652495236,0,0,True,correct
+5614,5.0,1.0,15.0,9.0,False,0.34997331392433073,0,0,True,correct
+5619,37.0,4.0,134.0,81.0,False,0.47651472876553397,0,0,True,correct
+5620,12.0,2.0,43.0,23.0,False,0.24530434290201467,0,0,True,correct
+5624,11.0,3.0,49.0,32.0,False,0.30385106580494686,0,0,True,correct
+5628,9.0,2.0,32.0,18.0,False,0.28648407288913136,0,0,True,correct
+5629,18.0,3.0,41.0,23.0,False,0.27619341423869054,0,0,True,correct
+5631,8.0,2.0,25.0,14.0,False,0.34389126523243885,0,0,True,correct
+5637,6.0,1.0,22.0,12.0,False,0.2767492071017528,0,0,True,correct
+5640,5.0,1.0,8.0,5.0,False,0.4454115339257121,0,0,True,correct
+5649,10.0,2.0,35.0,21.0,False,0.37783180662430077,0,0,True,correct
+5662,16.0,3.0,45.0,28.0,False,0.293022730440876,0,0,True,correct
+5665,5.0,1.0,11.0,7.0,False,0.35606171318333746,0,0,True,correct
+5668,9.0,2.0,18.0,9.0,False,0.2574941063568535,0,0,True,correct
+5674,7.0,1.0,22.0,16.0,False,0.2670401067050482,0,0,True,correct
+5675,47.0,6.0,120.0,78.0,False,0.5520863955922999,1,0,False,False positive (false alarm): other
+5679,31.0,4.0,104.0,71.0,False,0.4325881938403854,0,0,True,correct
+5680,57.0,8.0,129.0,85.0,False,0.5912046702262888,1,0,False,False positive (false alarm): large and complex but clean
+5682,17.0,2.0,38.0,26.0,False,0.25279604636659453,0,0,True,correct
+5688,29.0,6.0,71.0,44.0,False,0.33685332635578885,0,0,True,correct
+5689,25.0,5.0,62.0,40.0,False,0.30973881116192503,0,0,True,correct
+5696,11.0,1.0,23.0,15.0,False,0.23741078918361422,0,0,True,correct
+5700,16.0,1.0,63.0,33.0,False,0.26745580691206416,0,0,True,correct
+5707,27.0,2.0,31.0,18.0,False,0.5111380010368671,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+5710,105.0,6.0,556.0,308.0,False,0.3926734681427612,0,0,True,correct
+5711,13.0,2.0,23.0,12.0,False,0.3549760981000074,0,0,True,correct
+5715,41.0,4.0,0.0,0.0,False,0.6058700508876474,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+5718,17.0,3.0,58.0,37.0,False,0.2950368817717048,0,0,True,correct
+5720,20.0,2.0,56.0,33.0,False,0.46342932389417896,0,0,True,correct
+5722,26.0,6.0,0.0,0.0,False,0.4249063171177125,0,0,True,correct
+5725,32.0,4.0,99.0,57.0,False,0.4217535947042738,0,0,True,correct
+5729,20.0,1.0,65.0,38.0,False,0.25812332408099237,0,0,True,correct
+5730,119.0,16.0,418.0,241.0,False,0.7174713324884581,1,0,False,False positive (false alarm): large and complex but clean
+5731,159.0,30.0,569.0,326.0,False,0.7214681345664381,1,0,False,False positive (false alarm): large and complex but clean
+5740,7.0,1.0,19.0,13.0,False,0.2811981916711336,0,0,True,correct
+5741,8.0,1.0,22.0,15.0,False,0.2963708801352614,0,0,True,correct
+5745,21.0,4.0,50.0,29.0,False,0.3140131535144297,0,0,True,correct
+5746,84.0,13.0,226.0,131.0,False,0.671845497673085,1,0,False,False positive (false alarm): large and complex but clean
+5747,41.0,3.0,71.0,37.0,False,0.623969897140458,1,0,False,False positive (false alarm): other
+5750,20.0,11.0,53.0,34.0,False,0.313723161984977,0,0,True,correct
+5765,20.0,4.0,31.0,23.0,False,0.40584668780102656,0,0,True,correct
+5766,50.0,10.0,236.0,146.0,False,0.4499870924409457,0,0,True,correct
+5772,117.0,19.0,353.0,216.0,False,0.6991482873116939,1,0,False,False positive (false alarm): large and complex but clean
+5788,9.0,1.0,23.0,13.0,False,0.23530924647650775,0,0,True,correct
+5791,42.0,2.0,144.0,93.0,False,0.36525385629538476,0,0,True,correct
+5796,79.0,7.0,190.0,113.0,False,0.6132969280842132,1,0,False,False positive (false alarm): other
+5801,43.0,7.0,96.0,60.0,False,0.4587815457059461,0,0,True,correct
+5802,36.0,4.0,79.0,48.0,False,0.34649442278481546,0,0,True,correct
+5807,40.0,6.0,0.0,0.0,False,0.552958850585626,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+5808,7.0,2.0,8.0,5.0,False,0.4400936766899138,0,0,True,correct
+5824,26.0,11.0,0.0,0.0,False,0.40211776402386024,0,0,True,correct
+5825,87.0,13.0,0.0,0.0,False,0.6471943519881893,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+5830,12.0,2.0,22.0,11.0,False,0.3004494385683223,0,0,True,correct
+5831,16.0,3.0,48.0,26.0,False,0.3401167473408774,0,0,True,correct
+5834,12.0,2.0,27.0,16.0,False,0.24262027131997893,0,0,True,correct
+5840,131.0,6.0,336.0,200.0,False,0.643012962902415,1,0,False,False positive (false alarm): other
+5846,31.0,1.0,81.0,45.0,False,0.3168224505222967,0,0,True,correct
+5847,119.0,37.0,595.0,336.0,False,0.6936006935812092,1,0,False,False positive (false alarm): large and complex but clean
+5855,10.0,1.0,44.0,23.0,False,0.20635921640586521,0,0,True,correct
+5859,34.0,11.0,0.0,0.0,False,0.4792544178033722,0,0,True,correct
+5862,139.0,2.0,0.0,0.0,False,0.6678973424599821,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+5865,8.0,1.0,17.0,9.0,False,0.36571217010726054,0,0,True,correct
+5866,10.0,2.0,37.0,19.0,False,0.2217167091484952,0,0,True,correct
+5878,24.0,6.0,99.0,57.0,False,0.3022881442805518,0,0,True,correct
+5880,10.0,1.0,38.0,21.0,False,0.3024521511762572,0,0,True,correct
+5882,108.0,20.0,283.0,177.0,False,0.713105174381106,1,0,False,False positive (false alarm): large and complex but clean
+5883,17.0,2.0,41.0,23.0,False,0.2845002416439844,0,0,True,correct
+5886,11.0,1.0,48.0,28.0,False,0.2358748002176543,0,0,True,correct
+5890,31.0,2.0,0.0,0.0,False,0.5142209414360108,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+5894,17.0,3.0,59.0,31.0,False,0.32698313864666917,0,0,True,correct
+5898,10.0,1.0,56.0,30.0,False,0.19018983784189797,0,0,True,correct
+5901,40.0,9.0,0.0,0.0,False,0.528971239325762,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+5907,17.0,1.0,53.0,39.0,False,0.27998960568858516,0,0,True,correct
+5908,5.0,1.0,18.0,10.0,False,0.3269342032458046,0,0,True,correct
+5912,24.0,3.0,100.0,55.0,False,0.3190208491503397,0,0,True,correct
+5916,22.0,6.0,105.0,60.0,False,0.33468063194783987,0,0,True,correct
+5918,21.0,2.0,109.0,59.0,False,0.30479981219304664,0,0,True,correct
+5927,13.0,3.0,27.0,17.0,False,0.4107801185910199,0,0,True,correct
+5931,46.0,9.0,164.0,92.0,False,0.45660776396290254,0,0,True,correct
+5935,22.0,1.0,20.0,12.0,False,0.3286631566473793,0,0,True,correct
+5942,379.0,57.0,1215.0,704.0,False,0.7989642684113046,1,0,False,False positive (false alarm): large and complex but clean
+5944,25.0,4.0,83.0,44.0,False,0.33083105400721874,0,0,True,correct
+5946,24.0,2.0,55.0,31.0,False,0.4227899311996336,0,0,True,correct
+5960,17.0,1.0,52.0,27.0,False,0.31812943164404456,0,0,True,correct
+5974,39.0,5.0,125.0,73.0,False,0.45057820901571344,0,0,True,correct
+5978,7.0,1.0,15.0,10.0,False,0.27876255358284097,0,0,True,correct
+5982,84.0,19.0,167.0,107.0,False,0.6917598150754433,1,0,False,False positive (false alarm): large and complex but clean
+5984,5.0,1.0,19.0,11.0,False,0.2640439449481912,0,0,True,correct
+5987,12.0,2.0,25.0,16.0,False,0.2712430176698758,0,0,True,correct
+5989,26.0,4.0,107.0,60.0,False,0.35007168712275044,0,0,True,correct
+6002,64.0,10.0,148.0,86.0,False,0.5516657012201255,1,0,False,False positive (false alarm): large and complex but clean
+6004,17.0,2.0,38.0,20.0,False,0.4129210816686626,0,0,True,correct
+6012,22.0,2.0,88.0,52.0,False,0.36795503587540446,0,0,True,correct
+6018,29.0,6.0,57.0,32.0,False,0.41736673175266625,0,0,True,correct
+6020,17.0,3.0,73.0,50.0,False,0.2800224785199461,0,0,True,correct
+6025,6.0,1.0,20.0,11.0,False,0.32027403493584566,0,0,True,correct
+6026,2.0,1.0,1.0,1.0,False,0.4686665044058281,0,0,True,correct
+6030,62.0,4.0,260.0,143.0,False,0.4356185884716229,0,0,True,correct
+6046,67.0,18.0,301.0,188.0,False,0.4319349938389484,0,0,True,correct
+6054,6.0,1.0,1.0,1.0,False,0.4454770146387136,0,0,True,correct
+6060,6.0,1.0,27.0,19.0,False,0.27618216355114444,0,0,True,correct
+6069,14.0,3.0,54.0,35.0,False,0.27545895467936227,0,0,True,correct
+6087,34.0,6.0,72.0,42.0,False,0.4772053858118,0,0,True,correct
+6089,19.0,3.0,41.0,26.0,False,0.28694553237947923,0,0,True,correct
+6091,8.0,1.0,21.0,11.0,False,0.30567509204151805,0,0,True,correct
+6099,7.0,1.0,17.0,9.0,False,0.34270152151164396,0,0,True,correct
+6110,18.0,6.0,90.0,52.0,False,0.22550541406097505,0,0,True,correct
+6146,16.0,2.0,66.0,46.0,False,0.31620184379226574,0,0,True,correct
+6153,11.0,2.0,17.0,11.0,False,0.2983422455987797,0,0,True,correct
+6156,88.0,34.0,432.0,285.0,False,0.5846635166213627,1,0,False,False positive (false alarm): large and complex but clean
+6160,21.0,3.0,0.0,0.0,False,0.4255786105822975,0,0,True,correct
+6168,486.0,23.0,2443.0,1598.0,False,0.8047160428737923,1,0,False,False positive (false alarm): large and complex but clean
+6170,362.0,44.0,1709.0,963.0,False,0.8163580530358537,1,0,False,False positive (false alarm): large and complex but clean
+6178,39.0,4.0,59.0,32.0,False,0.530737124017007,1,0,False,False positive (false alarm): other
+6180,36.0,5.0,0.0,0.0,False,0.5511357579408893,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+6193,22.0,8.0,85.0,52.0,False,0.3180198114518591,0,0,True,correct
+6202,64.0,9.0,157.0,89.0,False,0.5831532547197944,1,0,False,False positive (false alarm): large and complex but clean
+6203,32.0,3.0,69.0,41.0,False,0.2976361502396659,0,0,True,correct
+6206,110.0,32.0,408.0,243.0,False,0.6485371566169359,1,0,False,False positive (false alarm): large and complex but clean
+6211,32.0,2.0,92.0,51.0,False,0.48731006430351625,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+6220,50.0,15.0,166.0,103.0,False,0.460094292146509,0,0,True,correct
+6227,51.0,4.0,181.0,109.0,False,0.5618786498736066,1,0,False,False positive (false alarm): other
+6238,5.0,1.0,17.0,10.0,False,0.2995863677334312,0,0,True,correct
+6239,34.0,3.0,95.0,54.0,False,0.47085509667075,0,0,True,correct
+6242,12.0,2.0,33.0,18.0,False,0.2311834899548393,0,0,True,correct
+6245,22.0,3.0,69.0,39.0,False,0.3837848536010691,0,0,True,correct
+6252,36.0,5.0,128.0,68.0,False,0.43558085347205444,0,0,True,correct
+6253,48.0,12.0,166.0,98.0,False,0.472307640335675,0,0,True,correct
+6257,40.0,7.0,164.0,92.0,False,0.4746125490906415,0,0,True,correct
+6259,27.0,1.0,56.0,36.0,False,0.37038653081195794,0,0,True,correct
+6260,34.0,1.0,80.0,55.0,False,0.41704021373400335,0,0,True,correct
+6270,8.0,1.0,16.0,9.0,False,0.5580060045705348,1,0,False,False positive (false alarm): other
+6277,57.0,6.0,198.0,112.0,False,0.49390943767904116,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+6284,5.0,1.0,19.0,12.0,False,0.26532408134463803,0,0,True,correct
+6285,23.0,11.0,126.0,75.0,False,0.3159415929883868,0,0,True,correct
+6288,12.0,2.0,23.0,14.0,False,0.27915723161497463,0,0,True,correct
+6289,19.0,3.0,40.0,26.0,False,0.4079685845141972,0,0,True,correct
+6290,83.0,14.0,236.0,136.0,False,0.6859768989191382,1,0,False,False positive (false alarm): large and complex but clean
+6305,9.0,1.0,25.0,13.0,False,0.22564631491222303,0,0,True,correct
+6306,40.0,12.0,146.0,87.0,False,0.33218797491573526,0,0,True,correct
+6318,20.0,9.0,92.0,54.0,False,0.2384538844621697,0,0,True,correct
+6319,420.0,36.0,1188.0,743.0,False,0.7947827314098465,1,0,False,False positive (false alarm): large and complex but clean
+6331,17.0,2.0,56.0,32.0,False,0.25172355653878814,0,0,True,correct
+6333,23.0,3.0,73.0,41.0,False,0.33681790375895704,0,0,True,correct
+6338,133.0,12.0,436.0,241.0,False,0.7059358277940796,1,0,False,False positive (false alarm): large and complex but clean
+6343,78.0,13.0,233.0,140.0,False,0.6476937634334637,1,0,False,False positive (false alarm): large and complex but clean
+6347,81.0,5.0,0.0,0.0,False,0.6439868977954082,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+6350,21.0,2.0,30.0,17.0,False,0.4595615168488632,0,0,True,correct
+6355,85.0,16.0,0.0,0.0,False,0.728112077831633,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+6356,48.0,13.0,156.0,88.0,False,0.4149466392376741,0,0,True,correct
+6360,49.0,13.0,156.0,88.0,False,0.39773954332843775,0,0,True,correct
+6375,25.0,3.0,68.0,37.0,False,0.3684137699836163,0,0,True,correct
+6376,8.0,1.0,19.0,11.0,False,0.2962073946945297,0,0,True,correct
+6386,25.0,5.0,81.0,44.0,False,0.24895704475016273,0,0,True,correct
+6387,24.0,4.0,71.0,38.0,False,0.19433077501762358,0,0,True,correct
+6391,23.0,14.0,148.0,89.0,False,0.3257844974706865,0,0,True,correct
+6393,12.0,2.0,35.0,18.0,False,0.23601496628197544,0,0,True,correct
+6395,51.0,14.0,204.0,118.0,False,0.3307742562253075,0,0,True,correct
+6396,25.0,7.0,99.0,56.0,False,0.2932456958331402,0,0,True,correct
+6397,34.0,2.0,83.0,54.0,False,0.5932603333811808,1,0,False,False positive (false alarm): other
+6402,33.0,1.0,85.0,56.0,False,0.3658925139168235,0,0,True,correct
+6404,83.0,5.0,258.0,170.0,False,0.5101544789707946,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+6411,36.0,4.0,97.0,50.0,False,0.5482413986799315,1,0,False,False positive (false alarm): other
+6417,25.0,6.0,84.0,49.0,False,0.4122687352629133,0,0,True,correct
+6422,17.0,2.0,55.0,33.0,False,0.23319051269001442,0,0,True,correct
+6435,31.0,6.0,84.0,49.0,False,0.34667214503021954,0,0,True,correct
+6442,32.0,4.0,97.0,54.0,False,0.46672585299394004,0,0,True,correct
+6460,55.0,8.0,98.0,57.0,False,0.6390600420355476,1,0,False,False positive (false alarm): large and complex but clean
+6461,28.0,4.0,88.0,50.0,False,0.352559149255734,0,0,True,correct
+6463,26.0,4.0,80.0,45.0,False,0.3113557935174417,0,0,True,correct
+6464,26.0,4.0,100.0,56.0,False,0.3499739760324585,0,0,True,correct
+6476,58.0,8.0,207.0,116.0,False,0.4022842236168545,0,0,True,correct
+6478,59.0,8.0,219.0,124.0,False,0.40968228499665527,0,0,True,correct
+6481,15.0,2.0,36.0,20.0,False,0.2670576331238822,0,0,True,correct
+6507,150.0,17.0,503.0,273.0,False,0.7471600921537658,1,0,False,False positive (false alarm): large and complex but clean
+6515,29.0,5.0,102.0,51.0,False,0.3464063992045392,0,0,True,correct
+6516,6.0,1.0,33.0,17.0,False,0.2650254987958281,0,0,True,correct
+6518,28.0,5.0,91.0,53.0,False,0.37079332170627083,0,0,True,correct
+6519,20.0,2.0,77.0,42.0,False,0.31953832656730863,0,0,True,correct
+6521,15.0,2.0,55.0,29.0,False,0.27490849821267604,0,0,True,correct
+6540,25.0,3.0,74.0,44.0,False,0.3402857271309821,0,0,True,correct
+6556,11.0,3.0,39.0,23.0,False,0.33358197697436304,0,0,True,correct
+6557,29.0,5.0,0.0,0.0,False,0.4614618523633401,0,0,True,correct
+6560,36.0,7.0,81.0,52.0,False,0.3553658641877638,0,0,True,correct
+6568,47.0,14.0,228.0,146.0,False,0.4686925567152285,0,0,True,correct
+6571,9.0,2.0,20.0,14.0,False,0.25345961721980476,0,0,True,correct
+6573,35.0,5.0,0.0,0.0,False,0.5537063206704802,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+6575,54.0,17.0,0.0,0.0,False,0.5968939941900033,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+6576,11.0,2.0,38.0,23.0,False,0.31475029953057065,0,0,True,correct
+6582,25.0,7.0,68.0,42.0,False,0.46076722283653776,0,0,True,correct
+6585,26.0,6.0,78.0,42.0,False,0.45398851929005485,0,0,True,correct
+6596,11.0,1.0,55.0,29.0,False,0.29391715304558885,0,0,True,correct
+6604,26.0,4.0,79.0,42.0,False,0.342629708321532,0,0,True,correct
+6605,15.0,2.0,39.0,24.0,False,0.48570284330017294,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+6626,79.0,5.0,205.0,110.0,False,0.5397388481500714,1,0,False,False positive (false alarm): other
+6635,19.0,4.0,40.0,25.0,False,0.2976938554180973,0,0,True,correct
+6654,9.0,2.0,22.0,16.0,False,0.3387799200267065,0,0,True,correct
+6660,24.0,7.0,129.0,79.0,False,0.2850183824432902,0,0,True,correct
+6661,29.0,1.0,62.0,38.0,False,0.3750587151858435,0,0,True,correct
+6665,36.0,7.0,79.0,48.0,False,0.41337108316551197,0,0,True,correct
+6673,6.0,1.0,11.0,6.0,False,0.37186391397428953,0,0,True,correct
+6679,39.0,9.0,81.0,46.0,False,0.3742050849899109,0,0,True,correct
+6680,8.0,3.0,18.0,10.0,False,0.32215833353823486,0,0,True,correct
+6681,93.0,10.0,130.0,71.0,False,0.6585654949731001,1,0,False,False positive (false alarm): large and complex but clean
+6686,17.0,5.0,58.0,34.0,False,0.2529542232680991,0,0,True,correct
+6689,7.0,1.0,21.0,11.0,False,0.27613470780246585,0,0,True,correct
+6693,19.0,2.0,24.0,16.0,False,0.4162173471274635,0,0,True,correct
+6695,27.0,3.0,69.0,39.0,False,0.37926483354175117,0,0,True,correct
+6700,24.0,3.0,62.0,39.0,False,0.441040311703156,0,0,True,correct
+6703,79.0,9.0,0.0,0.0,False,0.6214020316422434,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+6714,15.0,1.0,40.0,21.0,False,0.34552039229398435,0,0,True,correct
+6731,33.0,10.0,104.0,65.0,False,0.412524730308193,0,0,True,correct
+6740,20.0,4.0,84.0,59.0,False,0.24546160301338393,0,0,True,correct
+6742,7.0,1.0,21.0,11.0,False,0.256267179882907,0,0,True,correct
+6765,9.0,1.0,19.0,10.0,False,0.3110151374773752,0,0,True,correct
+6767,14.0,5.0,73.0,48.0,False,0.24194973276215614,0,0,True,correct
+6773,18.0,2.0,72.0,44.0,False,0.4638630532228624,0,0,True,correct
+6785,7.0,1.0,29.0,21.0,False,0.2641573046268952,0,0,True,correct
+6795,25.0,2.0,52.0,33.0,False,0.37739147474851975,0,0,True,correct
+6797,16.0,2.0,32.0,21.0,False,0.45413100664071204,0,0,True,correct
+6804,18.0,3.0,47.0,30.0,False,0.34637941638252545,0,0,True,correct
+6807,19.0,3.0,47.0,30.0,False,0.37081379927430086,0,0,True,correct
+6823,55.0,17.0,143.0,83.0,False,0.4647076851666725,0,0,True,correct
+6826,8.0,4.0,26.0,17.0,False,0.37306012509083863,0,0,True,correct
+6835,7.0,3.0,18.0,12.0,False,0.2755611575200902,0,0,True,correct
+6841,7.0,1.0,9.0,5.0,False,0.3845822106676457,0,0,True,correct
+6847,75.0,6.0,100.0,57.0,False,0.5347910327740255,1,0,False,False positive (false alarm): other
+6848,112.0,13.0,305.0,169.0,False,0.6490888639970473,1,0,False,False positive (false alarm): large and complex but clean
+6859,14.0,2.0,44.0,28.0,False,0.2835787545078016,0,0,True,correct
+6863,5.0,1.0,10.0,7.0,False,0.3376942981522102,0,0,True,correct
+6867,5.0,1.0,15.0,10.0,False,0.21279146164722582,0,0,True,correct
+6871,90.0,11.0,223.0,125.0,False,0.5691622228246542,1,0,False,False positive (false alarm): large and complex but clean
+6873,10.0,1.0,24.0,15.0,False,0.24366927048762096,0,0,True,correct
+6875,33.0,5.0,89.0,53.0,False,0.36699302503952996,0,0,True,correct
+6877,17.0,3.0,51.0,32.0,False,0.39179898917618494,0,0,True,correct
+6887,34.0,4.0,0.0,0.0,False,0.513864757727179,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+6891,52.0,8.0,128.0,66.0,False,0.4624479754144103,0,0,True,correct
+6910,75.0,9.0,292.0,157.0,False,0.529742847991486,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+6911,47.0,5.0,122.0,71.0,False,0.47368459632405785,0,0,True,correct
+6922,7.0,1.0,13.0,8.0,False,0.3625050314341146,0,0,True,correct
+6925,127.0,23.0,558.0,378.0,False,0.526091980533938,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+6926,28.0,4.0,93.0,59.0,False,0.46744786739245164,0,0,True,correct
+6933,8.0,1.0,18.0,11.0,False,0.2978778066848925,0,0,True,correct
+6951,61.0,5.0,271.0,197.0,False,0.5280020390925796,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+6965,46.0,6.0,127.0,80.0,False,0.5783887602847237,1,0,False,False positive (false alarm): other
+6966,32.0,5.0,105.0,68.0,False,0.4993870268038696,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+6983,25.0,1.0,61.0,42.0,False,0.34190645472267645,0,0,True,correct
+6986,22.0,1.0,56.0,33.0,False,0.26689590573804156,0,0,True,correct
+6992,19.0,3.0,37.0,24.0,False,0.4078712968570521,0,0,True,correct
+6998,24.0,3.0,50.0,26.0,False,0.49394990936064187,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+6999,5.0,1.0,12.0,7.0,False,0.36749695312713127,0,0,True,correct
+7000,18.0,4.0,48.0,32.0,False,0.35951356955678004,0,0,True,correct
+7003,7.0,1.0,22.0,12.0,False,0.22652369719575036,0,0,True,correct
+7007,50.0,4.0,143.0,86.0,False,0.5930867163509055,1,0,False,False positive (false alarm): other
+7010,18.0,1.0,56.0,37.0,False,0.3100598236031338,0,0,True,correct
+7011,60.0,7.0,189.0,116.0,False,0.4443828559318551,0,0,True,correct
+7025,23.0,2.0,71.0,45.0,False,0.4003021044103089,0,0,True,correct
+7031,31.0,4.0,123.0,82.0,False,0.44711672245126405,0,0,True,correct
+7037,33.0,7.0,136.0,91.0,False,0.5443246809989479,1,0,False,False positive (false alarm): other
+7047,64.0,8.0,0.0,0.0,False,0.6414063323061913,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+7049,38.0,9.0,147.0,95.0,False,0.43970720089305154,0,0,True,correct
+7050,22.0,5.0,41.0,23.0,False,0.2845131336458048,0,0,True,correct
+7058,21.0,2.0,68.0,44.0,False,0.4596846305215042,0,0,True,correct
+7063,36.0,12.0,99.0,55.0,False,0.431066786637522,0,0,True,correct
+7066,25.0,7.0,85.0,45.0,False,0.37625577475120414,0,0,True,correct
+7068,50.0,17.0,157.0,87.0,False,0.36982856647028944,0,0,True,correct
+7081,12.0,1.0,39.0,23.0,False,0.2925682409288758,0,0,True,correct
+7086,13.0,4.0,56.0,34.0,False,0.21221154259366823,0,0,True,correct
+7089,24.0,4.0,39.0,28.0,False,0.35285770609072614,0,0,True,correct
+7094,29.0,1.0,125.0,90.0,False,0.4435431202428017,0,0,True,correct
+7095,16.0,1.0,51.0,34.0,False,0.29901336028057385,0,0,True,correct
+7107,72.0,19.0,268.0,158.0,False,0.6381228628414655,1,0,False,False positive (false alarm): large and complex but clean
+7108,33.0,2.0,88.0,61.0,False,0.3910950810029001,0,0,True,correct
+7119,17.0,1.0,72.0,47.0,False,0.2711822796026048,0,0,True,correct
+7135,23.0,3.0,80.0,47.0,False,0.39682981317494964,0,0,True,correct
+7136,54.0,4.0,188.0,110.0,False,0.42778641944047546,0,0,True,correct
+7140,57.0,4.0,210.0,131.0,False,0.3576106324353259,0,0,True,correct
+7142,110.0,14.0,324.0,189.0,False,0.7331922799508489,1,0,False,False positive (false alarm): large and complex but clean
+7149,20.0,3.0,41.0,28.0,False,0.6540065032704054,1,0,False,False positive (false alarm): other
+7150,37.0,5.0,74.0,52.0,False,0.4209346273417872,0,0,True,correct
+7156,33.0,2.0,142.0,95.0,False,0.4636659848059854,0,0,True,correct
+7162,6.0,1.0,23.0,12.0,False,0.2895851314852698,0,0,True,correct
+7168,57.0,5.0,140.0,81.0,False,0.48568579573663884,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+7177,45.0,16.0,126.0,71.0,False,0.33979511358958586,0,0,True,correct
+7189,15.0,3.0,52.0,33.0,False,0.4634462605683888,0,0,True,correct
+7192,73.0,9.0,312.0,161.0,False,0.48626856365501697,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+7199,17.0,3.0,40.0,22.0,False,0.29671867978169114,0,0,True,correct
+7201,14.0,2.0,44.0,32.0,False,0.28050202374437716,0,0,True,correct
+7203,10.0,4.0,35.0,20.0,False,0.22841777772306815,0,0,True,correct
+7206,86.0,13.0,0.0,0.0,False,0.6711322114582239,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+7227,29.0,3.0,111.0,60.0,False,0.44297511880464785,0,0,True,correct
+7230,21.0,4.0,76.0,56.0,False,0.28733144691322404,0,0,True,correct
+7233,10.0,2.0,28.0,14.0,False,0.2718228389861434,0,0,True,correct
+7239,26.0,11.0,0.0,0.0,False,0.3884005749329634,0,0,True,correct
+7244,42.0,5.0,74.0,40.0,False,0.627813182908987,1,0,False,False positive (false alarm): other
+7249,34.0,19.0,0.0,0.0,False,0.5249445507390633,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+7253,24.0,3.0,68.0,36.0,False,0.36970770334479364,0,0,True,correct
+7259,13.0,4.0,70.0,36.0,False,0.20544581187845276,0,0,True,correct
+7265,12.0,4.0,39.0,25.0,False,0.29590774341947246,0,0,True,correct
+7271,41.0,9.0,277.0,197.0,False,0.40493031102673294,0,0,True,correct
+7274,80.0,18.0,195.0,117.0,False,0.681434973252397,1,0,False,False positive (false alarm): large and complex but clean
+7280,149.0,10.0,580.0,297.0,False,0.7048409081637838,1,0,False,False positive (false alarm): large and complex but clean
+7283,77.0,7.0,237.0,137.0,False,0.52811407843328,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+7289,6.0,1.0,12.0,8.0,False,0.35374175066091496,0,0,True,correct
+7306,23.0,5.0,47.0,30.0,False,0.43964115513387536,0,0,True,correct
+7307,16.0,5.0,71.0,41.0,False,0.38335806823763074,0,0,True,correct
+7308,21.0,2.0,40.0,21.0,False,0.47961585101363435,0,0,True,correct
+7309,13.0,1.0,24.0,12.0,False,0.33901545176416903,0,0,True,correct
+7310,50.0,3.0,148.0,76.0,False,0.531862281738624,1,0,False,False positive (false alarm): other
+7317,16.0,4.0,36.0,20.0,False,0.2838362561933161,0,0,True,correct
+7321,10.0,3.0,21.0,14.0,False,0.2991005960968138,0,0,True,correct
+7341,15.0,2.0,30.0,17.0,False,0.3824682808364053,0,0,True,correct
+7342,16.0,2.0,34.0,19.0,False,0.32810481997116314,0,0,True,correct
+7344,14.0,2.0,26.0,15.0,False,0.35057618597704887,0,0,True,correct
+7354,17.0,7.0,53.0,35.0,False,0.3112730453364393,0,0,True,correct
+7365,17.0,4.0,44.0,26.0,False,0.24476338547593096,0,0,True,correct
+7366,42.0,5.0,62.0,41.0,False,0.4985530939105898,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+7373,22.0,1.0,106.0,54.0,False,0.262378011876405,0,0,True,correct
+7374,22.0,1.0,106.0,54.0,False,0.25827549661917637,0,0,True,correct
+7376,23.0,5.0,94.0,55.0,False,0.33783953758600066,0,0,True,correct
+7380,7.0,3.0,23.0,13.0,False,0.2630240667130018,0,0,True,correct
+7395,18.0,2.0,33.0,19.0,False,0.3794352498000706,0,0,True,correct
+7398,23.0,3.0,48.0,27.0,False,0.48430791093682457,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+7400,23.0,2.0,48.0,28.0,False,0.44071739450716085,0,0,True,correct
+7401,23.0,2.0,58.0,34.0,False,0.4048540558655629,0,0,True,correct
+7410,50.0,9.0,149.0,86.0,False,0.5544339737593732,1,0,False,False positive (false alarm): other
+7419,35.0,7.0,60.0,35.0,False,0.543677326914217,1,0,False,False positive (false alarm): other
+7421,23.0,4.0,31.0,19.0,False,0.40020530748497346,0,0,True,correct
+7426,7.0,1.0,16.0,9.0,False,0.5119086844029332,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+7438,54.0,13.0,171.0,94.0,False,0.39311939129538737,0,0,True,correct
+7441,4.0,1.0,11.0,6.0,False,0.3598884517367046,0,0,True,correct
+7445,10.0,2.0,27.0,13.0,False,0.2874733242468469,0,0,True,correct
+7446,26.0,5.0,53.0,28.0,False,0.37347027638124547,0,0,True,correct
+7450,46.0,8.0,99.0,56.0,False,0.5611550398843997,1,0,False,False positive (false alarm): other
+7452,46.0,4.0,170.0,91.0,False,0.5363237690761293,1,0,False,False positive (false alarm): other
+7459,51.0,7.0,91.0,52.0,False,0.563301208232395,1,0,False,False positive (false alarm): other
+7461,62.0,9.0,158.0,93.0,False,0.4656740602596321,0,0,True,correct
+7463,5.0,1.0,6.0,4.0,False,0.4663781250365655,0,0,True,correct
+7464,11.0,2.0,32.0,18.0,False,0.2084037323752052,0,0,True,correct
+7470,45.0,6.0,201.0,104.0,False,0.448964681871341,0,0,True,correct
+7471,13.0,3.0,29.0,16.0,False,0.35213286526057463,0,0,True,correct
+7477,9.0,2.0,14.0,9.0,False,0.3220619110825524,0,0,True,correct
+7482,18.0,4.0,33.0,18.0,False,0.4201215625840762,0,0,True,correct
+7486,46.0,10.0,115.0,70.0,False,0.4457828043955074,0,0,True,correct
+7489,27.0,6.0,0.0,0.0,False,0.4129352459301413,0,0,True,correct
+7498,12.0,2.0,15.0,10.0,False,0.39804611416370744,0,0,True,correct
+7502,11.0,1.0,49.0,25.0,False,0.21634600658420852,0,0,True,correct
+7510,17.0,2.0,43.0,29.0,False,0.36468597116201223,0,0,True,correct
+7511,40.0,9.0,155.0,91.0,False,0.5384220863401471,1,0,False,False positive (false alarm): other
+7513,99.0,13.0,336.0,182.0,False,0.7150586019612989,1,0,False,False positive (false alarm): large and complex but clean
+7517,39.0,10.0,184.0,117.0,False,0.37284139907135583,0,0,True,correct
+7522,13.0,2.0,20.0,12.0,False,0.25452426214418716,0,0,True,correct
+7523,17.0,2.0,41.0,24.0,False,0.30569947442625933,0,0,True,correct
+7524,11.0,2.0,21.0,12.0,False,0.310930671591015,0,0,True,correct
+7526,18.0,1.0,33.0,21.0,False,0.32758804884328896,0,0,True,correct
+7529,195.0,11.0,764.0,391.0,False,0.5571499924975281,1,0,False,False positive (false alarm): large and complex but clean
+7537,8.0,2.0,11.0,7.0,False,0.38197963948721153,0,0,True,correct
+7546,40.0,6.0,211.0,148.0,False,0.5510527596748244,1,0,False,False positive (false alarm): other
+7549,54.0,7.0,137.0,78.0,False,0.5397394351872159,1,0,False,False positive (false alarm): other
+7550,16.0,2.0,45.0,35.0,False,0.38614728663034353,0,0,True,correct
+7552,18.0,4.0,28.0,16.0,False,0.30457752798048543,0,0,True,correct
+7563,15.0,4.0,37.0,21.0,False,0.25593831583108906,0,0,True,correct
+7571,10.0,3.0,27.0,14.0,False,0.3480989561868499,0,0,True,correct
+7572,4.0,1.0,13.0,7.0,False,0.35910405295075276,0,0,True,correct
+7577,11.0,2.0,20.0,12.0,False,0.289815554922279,0,0,True,correct
+7582,19.0,3.0,67.0,35.0,False,0.35485019027083664,0,0,True,correct
+7596,8.0,3.0,27.0,15.0,False,0.3703000661174921,0,0,True,correct
+7598,21.0,4.0,65.0,37.0,False,0.3379780172813544,0,0,True,correct
+7600,72.0,10.0,264.0,152.0,False,0.3020942938277266,0,0,True,correct
+7604,18.0,2.0,47.0,31.0,False,0.388810180659373,0,0,True,correct
+7608,42.0,6.0,127.0,75.0,False,0.4441701493398184,0,0,True,correct
+7609,74.0,8.0,0.0,0.0,False,0.6341726470409895,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+7619,159.0,97.0,1153.0,693.0,False,0.7742906094714905,1,0,False,False positive (false alarm): large and complex but clean
+7620,17.0,1.0,71.0,37.0,False,0.1751133272786368,0,0,True,correct
+7626,213.0,64.0,783.0,500.0,False,0.5634733242673412,1,0,False,False positive (false alarm): large and complex but clean
+7627,11.0,1.0,49.0,25.0,False,0.20467038266952564,0,0,True,correct
+7644,31.0,7.0,116.0,68.0,False,0.32517801297680965,0,0,True,correct
+7647,5.0,1.0,16.0,9.0,False,0.3495808474354584,0,0,True,correct
+7652,8.0,2.0,18.0,8.0,False,0.29522318600623715,0,0,True,correct
+7658,38.0,6.0,84.0,50.0,False,0.432065077116356,0,0,True,correct
+7661,97.0,39.0,215.0,129.0,False,0.6845520505938667,1,0,False,False positive (false alarm): large and complex but clean
+7665,34.0,3.0,61.0,45.0,False,0.4668515681781481,0,0,True,correct
+7670,17.0,3.0,34.0,20.0,False,0.4360616391185934,0,0,True,correct
+7676,25.0,3.0,72.0,43.0,False,0.34738302467365056,0,0,True,correct
+7680,10.0,2.0,22.0,15.0,False,0.2814779731827611,0,0,True,correct
+7693,22.0,4.0,60.0,34.0,False,0.2014426255759894,0,0,True,correct
+7695,26.0,3.0,54.0,30.0,False,0.26089767254817703,0,0,True,correct
+7699,10.0,2.0,24.0,16.0,False,0.3303154528003598,0,0,True,correct
+7706,32.0,4.0,70.0,47.0,False,0.4193421456631526,0,0,True,correct
+7718,37.0,6.0,84.0,50.0,False,0.49675685155192617,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+7730,37.0,4.0,116.0,74.0,False,0.4727645562434097,0,0,True,correct
+7738,206.0,16.0,558.0,319.0,False,0.7557612072414864,1,0,False,False positive (false alarm): large and complex but clean
+7739,171.0,15.0,257.0,158.0,False,0.668055787858027,1,0,False,False positive (false alarm): large and complex but clean
+7740,43.0,2.0,28.0,18.0,False,0.6501967867339733,1,0,False,False positive (false alarm): other
+7746,140.0,20.0,259.0,179.0,False,0.6908610816517459,1,0,False,False positive (false alarm): large and complex but clean
+7750,123.0,11.0,277.0,164.0,False,0.6997804758795136,1,0,False,False positive (false alarm): large and complex but clean
+7756,104.0,7.0,243.0,154.0,False,0.6856746022243928,1,0,False,False positive (false alarm): other
+7764,30.0,2.0,46.0,26.0,False,0.5086216382851314,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+7768,60.0,6.0,130.0,81.0,False,0.4082242851258277,0,0,True,correct
+7769,61.0,3.0,38.0,25.0,False,0.6652880171142476,1,0,False,False positive (false alarm): other
+7770,30.0,7.0,90.0,47.0,False,0.4073593379873767,0,0,True,correct
+7771,21.0,2.0,45.0,24.0,False,0.3851343022459565,0,0,True,correct
+7774,164.0,6.0,755.0,445.0,False,0.5505327808384862,1,0,False,False positive (false alarm): other
+7783,10.0,2.0,24.0,15.0,False,0.2959843876047859,0,0,True,correct
+7787,9.0,1.0,15.0,9.0,False,0.4578974773837473,0,0,True,correct
+7792,5.0,1.0,14.0,8.0,False,0.3700788108884544,0,0,True,correct
+7794,6.0,1.0,14.0,8.0,False,0.3723606240522205,0,0,True,correct
+7797,28.0,2.0,87.0,46.0,False,0.4025953229915313,0,0,True,correct
+7799,46.0,6.0,183.0,100.0,False,0.42377976681308244,0,0,True,correct
+7800,27.0,7.0,59.0,45.0,False,0.38219075604124725,0,0,True,correct
+7801,18.0,3.0,0.0,0.0,False,0.41633475046849205,0,0,True,correct
+7803,21.0,2.0,27.0,20.0,False,0.4389909189356026,0,0,True,correct
+7804,3.0,1.0,6.0,4.0,False,0.42165469420300766,0,0,True,correct
+7805,158.0,29.0,428.0,254.0,False,0.7638824426357098,1,0,False,False positive (false alarm): large and complex but clean
+7806,36.0,8.0,87.0,52.0,False,0.500699681179892,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+7809,64.0,5.0,213.0,114.0,False,0.4255832096416977,0,0,True,correct
+7814,74.0,7.0,281.0,150.0,False,0.5261465726756472,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+7816,27.0,3.0,82.0,44.0,False,0.4900643517382639,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+7817,34.0,3.0,131.0,72.0,False,0.3602535904703924,0,0,True,correct
+7825,52.0,5.0,171.0,95.0,False,0.5400688781489087,1,0,False,False positive (false alarm): other
+7827,41.0,4.0,117.0,65.0,False,0.6247490429861968,1,0,False,False positive (false alarm): other
+7833,14.0,1.0,117.0,61.0,False,0.33606451091335937,0,0,True,correct
+7837,36.0,8.0,87.0,52.0,False,0.47840361148054256,0,0,True,correct
+7840,32.0,1.0,128.0,69.0,False,0.2603301009214332,0,0,True,correct
+7841,69.0,5.0,265.0,142.0,False,0.4321594258779864,0,0,True,correct
+7846,9.0,2.0,14.0,8.0,False,0.3352188065189469,0,0,True,correct
+7847,44.0,5.0,147.0,77.0,False,0.55501880569079,1,0,False,False positive (false alarm): other
+7856,25.0,5.0,87.0,47.0,False,0.40635021112325515,0,0,True,correct
+7859,82.0,19.0,191.0,117.0,False,0.6052098725916072,1,0,False,False positive (false alarm): large and complex but clean
+7866,30.0,10.0,100.0,60.0,False,0.47302494206010043,0,0,True,correct
+7867,26.0,6.0,72.0,41.0,False,0.4099883562586298,0,0,True,correct
+7871,17.0,5.0,39.0,21.0,False,0.2746888673267789,0,0,True,correct
+7880,12.0,5.0,41.0,26.0,False,0.32775923157671344,0,0,True,correct
+7888,24.0,4.0,80.0,44.0,False,0.3666830467566723,0,0,True,correct
+7890,8.0,2.0,16.0,10.0,False,0.3179406631268646,0,0,True,correct
+7895,7.0,1.0,4.0,3.0,False,0.5391074884168578,1,0,False,False positive (false alarm): other
+7906,14.0,1.0,40.0,21.0,False,0.3573788572690766,0,0,True,correct
+7909,11.0,2.0,25.0,18.0,False,0.23303775950242134,0,0,True,correct
+7910,52.0,4.0,78.0,45.0,False,0.500011795395202,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+7916,8.0,1.0,53.0,29.0,False,0.23125666588384405,0,0,True,correct
+7920,25.0,2.0,34.0,19.0,False,0.4406192549406251,0,0,True,correct
+7921,15.0,2.0,43.0,27.0,False,0.34639015031116877,0,0,True,correct
+7934,19.0,1.0,44.0,27.0,False,0.373089241469463,0,0,True,correct
+7937,52.0,8.0,0.0,0.0,False,0.5939507222466934,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+7938,12.0,2.0,39.0,22.0,False,0.43653723702659064,0,0,True,correct
+7941,8.0,3.0,28.0,19.0,False,0.30296364541938625,0,0,True,correct
+7943,48.0,12.0,151.0,85.0,False,0.4092158810841225,0,0,True,correct
+7950,37.0,10.0,129.0,74.0,False,0.4339540188434715,0,0,True,correct
+7953,37.0,6.0,127.0,76.0,False,0.37859483344522643,0,0,True,correct
+7963,30.0,5.0,61.0,33.0,False,0.2882598984976237,0,0,True,correct
+7965,16.0,5.0,53.0,30.0,False,0.3088729091178761,0,0,True,correct
+7972,28.0,3.0,54.0,30.0,False,0.39818995924696876,0,0,True,correct
+7975,15.0,1.0,25.0,13.0,False,0.3031959239128774,0,0,True,correct
+7976,34.0,2.0,79.0,41.0,False,0.49719627727568055,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+7978,69.0,11.0,192.0,112.0,False,0.5661192530701583,1,0,False,False positive (false alarm): large and complex but clean
+7982,33.0,1.0,95.0,50.0,False,0.41743271987688807,0,0,True,correct
+7985,27.0,1.0,37.0,21.0,False,0.4556775976907561,0,0,True,correct
+7987,22.0,1.0,51.0,27.0,False,0.3980784290881809,0,0,True,correct
+7990,5.0,1.0,11.0,6.0,False,0.3548520362753452,0,0,True,correct
+7991,8.0,1.0,15.0,9.0,False,0.3491961730666494,0,0,True,correct
+7992,28.0,4.0,92.0,58.0,False,0.2773926894404518,0,0,True,correct
+7996,6.0,1.0,17.0,10.0,False,0.35309609054887037,0,0,True,correct
+7999,9.0,1.0,21.0,11.0,False,0.29276005333318733,0,0,True,correct
+8004,9.0,1.0,14.0,8.0,False,0.3354998225115626,0,0,True,correct
+8010,43.0,3.0,206.0,126.0,False,0.5645142949522169,1,0,False,False positive (false alarm): other
+8016,29.0,6.0,104.0,60.0,False,0.4184164027631475,0,0,True,correct
+8017,35.0,7.0,117.0,69.0,False,0.549102657333165,1,0,False,False positive (false alarm): other
+8029,14.0,2.0,37.0,24.0,False,0.48260928837444317,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8032,56.0,5.0,153.0,92.0,False,0.5526885018456243,1,0,False,False positive (false alarm): other
+8038,13.0,2.0,20.0,14.0,False,0.28231837583896024,0,0,True,correct
+8057,90.0,14.0,235.0,130.0,False,0.6659943938475571,1,0,False,False positive (false alarm): large and complex but clean
+8058,31.0,10.0,76.0,43.0,False,0.4773752849344715,0,0,True,correct
+8060,27.0,1.0,47.0,26.0,False,0.5064038175822823,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8063,65.0,2.0,165.0,90.0,False,0.6333240438595135,1,0,False,False positive (false alarm): other
+8066,48.0,3.0,101.0,54.0,False,0.6075851458236875,1,0,False,False positive (false alarm): other
+8069,24.0,1.0,36.0,20.0,False,0.4373365424790342,0,0,True,correct
+8070,25.0,1.0,36.0,20.0,False,0.43968557104242656,0,0,True,correct
+8076,9.0,2.0,20.0,12.0,False,0.24617410887523408,0,0,True,correct
+8077,6.0,1.0,12.0,7.0,False,0.36447848694211893,0,0,True,correct
+8081,4.0,1.0,16.0,9.0,False,0.3066256193494376,0,0,True,correct
+8086,15.0,3.0,24.0,15.0,False,0.32274543175843695,0,0,True,correct
+8098,14.0,3.0,17.0,10.0,False,0.31002277683851803,0,0,True,correct
+8101,10.0,2.0,15.0,10.0,False,0.49181587902057067,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8103,37.0,3.0,67.0,40.0,False,0.5469354174063596,1,0,False,False positive (false alarm): other
+8104,45.0,8.0,80.0,49.0,False,0.6427138000598672,1,0,False,False positive (false alarm): other
+8110,36.0,5.0,63.0,40.0,False,0.2885002771425416,0,0,True,correct
+8115,38.0,6.0,192.0,101.0,False,0.4491934431520271,0,0,True,correct
+8117,10.0,2.0,31.0,17.0,False,0.33290475324544666,0,0,True,correct
+8120,14.0,3.0,21.0,12.0,False,0.32642550932599435,0,0,True,correct
+8123,6.0,1.0,12.0,8.0,False,0.25198451999620913,0,0,True,correct
+8126,8.0,2.0,8.0,6.0,False,0.42881582407521057,0,0,True,correct
+8130,6.0,1.0,13.0,8.0,False,0.3741702717668014,0,0,True,correct
+8137,24.0,4.0,68.0,39.0,False,0.3257592801429815,0,0,True,correct
+8138,12.0,2.0,23.0,13.0,False,0.2720026682190767,0,0,True,correct
+8146,20.0,6.0,77.0,47.0,False,0.29904298639904564,0,0,True,correct
+8149,11.0,1.0,18.0,11.0,False,0.3596952931747086,0,0,True,correct
+8162,65.0,8.0,167.0,103.0,False,0.5571221068782706,1,0,False,False positive (false alarm): large and complex but clean
+8167,29.0,5.0,117.0,70.0,False,0.3470324380400409,0,0,True,correct
+8169,13.0,1.0,52.0,35.0,False,0.24619035684236845,0,0,True,correct
+8176,7.0,1.0,18.0,11.0,False,0.3186080467821991,0,0,True,correct
+8182,11.0,2.0,18.0,11.0,False,0.3335475276585908,0,0,True,correct
+8184,49.0,4.0,122.0,79.0,False,0.5136248712436442,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8189,91.0,8.0,0.0,0.0,False,0.6411138717132093,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+8190,38.0,5.0,109.0,61.0,False,0.6185892311025336,1,0,False,False positive (false alarm): other
+8192,28.0,3.0,70.0,44.0,False,0.2822199844083063,0,0,True,correct
+8201,52.0,9.0,197.0,107.0,False,0.3728123864095122,0,0,True,correct
+8204,11.0,1.0,25.0,15.0,False,0.30577115075174144,0,0,True,correct
+8205,133.0,16.0,451.0,250.0,False,0.7325441363180509,1,0,False,False positive (false alarm): large and complex but clean
+8208,11.0,2.0,18.0,10.0,False,0.4810747888757899,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8212,10.0,2.0,25.0,14.0,False,0.312923852514448,0,0,True,correct
+8214,8.0,2.0,21.0,12.0,False,0.3069708626677731,0,0,True,correct
+8217,11.0,2.0,23.0,14.0,False,0.2783943687866808,0,0,True,correct
+8222,33.0,4.0,87.0,46.0,False,0.3197382227807582,0,0,True,correct
+8229,62.0,9.0,115.0,67.0,False,0.5172088650238602,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8230,32.0,6.0,95.0,50.0,False,0.35880017455887364,0,0,True,correct
+8232,45.0,5.0,114.0,63.0,False,0.49881357205761917,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8233,17.0,3.0,35.0,21.0,False,0.3389282960924955,0,0,True,correct
+8234,21.0,3.0,45.0,27.0,False,0.3979864253391229,0,0,True,correct
+8237,47.0,7.0,181.0,136.0,False,0.3510931096997825,0,0,True,correct
+8256,46.0,6.0,83.0,51.0,False,0.23865929797617638,0,0,True,correct
+8267,59.0,7.0,186.0,101.0,False,0.4000921769941102,0,0,True,correct
+8271,10.0,1.0,42.0,23.0,False,0.2151696668420977,0,0,True,correct
+8274,141.0,40.0,412.0,225.0,False,0.7146233129018564,1,0,False,False positive (false alarm): large and complex but clean
+8279,9.0,3.0,43.0,24.0,False,0.25783498903101193,0,0,True,correct
+8284,18.0,1.0,58.0,34.0,False,0.26774310070760254,0,0,True,correct
+8288,29.0,5.0,0.0,0.0,False,0.45079513753470735,0,0,True,correct
+8292,21.0,1.0,81.0,41.0,False,0.2742058078028389,0,0,True,correct
+8303,22.0,2.0,49.0,30.0,False,0.4765678674846162,0,0,True,correct
+8312,68.0,10.0,265.0,153.0,False,0.46152952971066097,0,0,True,correct
+8316,233.0,32.0,890.0,522.0,False,0.7279246779943224,1,0,False,False positive (false alarm): large and complex but clean
+8322,25.0,2.0,64.0,35.0,False,0.446477579966804,0,0,True,correct
+8323,56.0,6.0,149.0,79.0,False,0.38619384472593254,0,0,True,correct
+8352,16.0,6.0,61.0,44.0,False,0.2702915826781787,0,0,True,correct
+8354,19.0,3.0,48.0,25.0,False,0.2856442210651159,0,0,True,correct
+8359,12.0,3.0,22.0,12.0,False,0.24216260529786846,0,0,True,correct
+8361,55.0,7.0,159.0,101.0,False,0.5271727084388541,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8367,118.0,18.0,466.0,268.0,False,0.626249231452707,1,0,False,False positive (false alarm): large and complex but clean
+8371,56.0,10.0,215.0,116.0,False,0.3811012858855683,0,0,True,correct
+8374,22.0,4.0,67.0,38.0,False,0.3635157838698531,0,0,True,correct
+8378,19.0,2.0,53.0,30.0,False,0.23961030110795345,0,0,True,correct
+8383,18.0,2.0,38.0,20.0,False,0.38740634398410406,0,0,True,correct
+8385,44.0,6.0,105.0,61.0,False,0.5038979711915842,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8388,37.0,8.0,102.0,61.0,False,0.5262820406425899,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8391,170.0,19.0,572.0,376.0,False,0.7017407239723855,1,0,False,False positive (false alarm): large and complex but clean
+8398,54.0,11.0,210.0,130.0,False,0.40846964351276527,0,0,True,correct
+8400,5.0,1.0,2.0,2.0,False,0.46044659940111904,0,0,True,correct
+8402,211.0,20.0,914.0,493.0,False,0.7220553659485948,1,0,False,False positive (false alarm): large and complex but clean
+8410,31.0,3.0,90.0,48.0,False,0.4452061755244789,0,0,True,correct
+8414,12.0,2.0,20.0,12.0,False,0.2793482590472158,0,0,True,correct
+8431,10.0,1.0,30.0,15.0,False,0.3592660531992959,0,0,True,correct
+8440,10.0,1.0,33.0,19.0,False,0.2911668595352107,0,0,True,correct
+8441,10.0,4.0,24.0,13.0,False,0.24196615780421102,0,0,True,correct
+8447,33.0,5.0,77.0,44.0,False,0.4207514264039583,0,0,True,correct
+8448,17.0,2.0,37.0,20.0,False,0.3648984376628926,0,0,True,correct
+8450,24.0,5.0,48.0,27.0,False,0.22613940044488087,0,0,True,correct
+8451,49.0,12.0,214.0,119.0,False,0.43229435287199275,0,0,True,correct
+8454,27.0,2.0,54.0,29.0,False,0.39727607519464586,0,0,True,correct
+8459,50.0,12.0,268.0,156.0,False,0.3226360457496397,0,0,True,correct
+8460,23.0,6.0,83.0,49.0,False,0.3543485264006535,0,0,True,correct
+8463,18.0,8.0,127.0,80.0,False,0.2414871454215409,0,0,True,correct
+8465,28.0,9.0,133.0,70.0,False,0.36812078186569197,0,0,True,correct
+8467,18.0,6.0,75.0,45.0,False,0.2690218119054837,0,0,True,correct
+8469,27.0,6.0,86.0,47.0,False,0.2640655527692923,0,0,True,correct
+8471,13.0,3.0,35.0,19.0,False,0.3075391012736193,0,0,True,correct
+8481,8.0,3.0,17.0,11.0,False,0.2477647603983016,0,0,True,correct
+8492,20.0,4.0,44.0,28.0,False,0.3331426898207503,0,0,True,correct
+8493,18.0,4.0,54.0,35.0,False,0.27084364763942853,0,0,True,correct
+8494,10.0,4.0,29.0,18.0,False,0.354468530738415,0,0,True,correct
+8495,36.0,14.0,75.0,52.0,False,0.49639046360649325,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8498,38.0,4.0,125.0,72.0,False,0.4414264413525242,0,0,True,correct
+8501,21.0,4.0,33.0,19.0,False,0.2520686004203551,0,0,True,correct
+8502,36.0,6.0,94.0,55.0,False,0.3696752975896647,0,0,True,correct
+8507,13.0,4.0,41.0,25.0,False,0.27909545108783534,0,0,True,correct
+8523,7.0,1.0,24.0,12.0,False,0.27940873336269023,0,0,True,correct
+8524,30.0,4.0,63.0,38.0,False,0.3962225640507127,0,0,True,correct
+8525,26.0,7.0,53.0,33.0,False,0.3460774537687745,0,0,True,correct
+8526,5.0,1.0,4.0,3.0,False,0.4684646151236685,0,0,True,correct
+8528,324.0,24.0,1266.0,722.0,False,0.8247551617199608,1,0,False,False positive (false alarm): large and complex but clean
+8530,58.0,6.0,161.0,96.0,False,0.4441234355284629,0,0,True,correct
+8531,46.0,8.0,111.0,68.0,False,0.4053143908907877,0,0,True,correct
+8533,185.0,12.0,375.0,214.0,False,0.7244514411056768,1,0,False,False positive (false alarm): large and complex but clean
+8535,176.0,50.0,632.0,410.0,False,0.6672969458237817,1,0,False,False positive (false alarm): large and complex but clean
+8546,25.0,9.0,101.0,60.0,False,0.5296342189708992,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8547,12.0,3.0,24.0,15.0,False,0.21107815284496978,0,0,True,correct
+8555,13.0,5.0,41.0,25.0,False,0.31923131532658644,0,0,True,correct
+8556,31.0,4.0,0.0,0.0,False,0.41360617065785693,0,0,True,correct
+8560,15.0,3.0,38.0,21.0,False,0.2263458941639347,0,0,True,correct
+8566,28.0,2.0,0.0,0.0,False,0.525130131436883,1,0,False,False positive (false alarm): zero Halstead counts (extraction gap)
+8570,33.0,3.0,41.0,26.0,False,0.5938783284981005,1,0,False,False positive (false alarm): other
+8572,7.0,1.0,13.0,8.0,False,0.30537653569431694,0,0,True,correct
+8586,4.0,2.0,18.0,10.0,False,0.26588037448141894,0,0,True,correct
+8589,20.0,3.0,40.0,24.0,False,0.5157131160388704,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8590,22.0,3.0,50.0,30.0,False,0.42421889109692507,0,0,True,correct
+8605,36.0,5.0,87.0,48.0,False,0.3981707363669844,0,0,True,correct
+8606,57.0,4.0,133.0,79.0,False,0.49546647983366654,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8611,83.0,6.0,253.0,134.0,False,0.5862580538076064,1,0,False,False positive (false alarm): other
+8614,72.0,10.0,272.0,180.0,False,0.5976790579102922,1,0,False,False positive (false alarm): large and complex but clean
+8619,4.0,1.0,10.0,6.0,False,0.3359483735254429,0,0,True,correct
+8624,41.0,4.0,104.0,66.0,False,0.44793643149796314,0,0,True,correct
+8630,37.0,4.0,114.0,71.0,False,0.5411754814763888,1,0,False,False positive (false alarm): other
+8631,19.0,5.0,81.0,41.0,False,0.2077919101147506,0,0,True,correct
+8632,33.0,10.0,168.0,85.0,False,0.45340020497122085,0,0,True,correct
+8642,4.0,2.0,14.0,8.0,False,0.3256974439057392,0,0,True,correct
+8655,11.0,3.0,36.0,19.0,False,0.2429614233111795,0,0,True,correct
+8657,27.0,6.0,98.0,50.0,False,0.22385561949114074,0,0,True,correct
+8660,25.0,5.0,95.0,49.0,False,0.2714549578310259,0,0,True,correct
+8664,4.0,1.0,14.0,8.0,False,0.3567879487969372,0,0,True,correct
+8669,54.0,6.0,149.0,90.0,False,0.5775405971661811,1,0,False,False positive (false alarm): other
+8672,11.0,3.0,31.0,16.0,False,0.23994891388238343,0,0,True,correct
+8683,14.0,3.0,34.0,19.0,False,0.3319661383295159,0,0,True,correct
+8686,68.0,7.0,170.0,104.0,False,0.5495911863213436,1,0,False,False positive (false alarm): other
+8692,4.0,1.0,16.0,9.0,False,0.35269139852358494,0,0,True,correct
+8694,28.0,3.0,68.0,42.0,False,0.3148698589926874,0,0,True,correct
+8696,26.0,6.0,105.0,54.0,False,0.2330644483174938,0,0,True,correct
+8701,26.0,3.0,66.0,42.0,False,0.3279200535586703,0,0,True,correct
+8707,18.0,4.0,48.0,33.0,False,0.3085210045405704,0,0,True,correct
+8708,51.0,8.0,137.0,73.0,False,0.5532570073055972,1,0,False,False positive (false alarm): other
+8710,28.0,4.0,72.0,39.0,False,0.28422671474701955,0,0,True,correct
+8714,5.0,2.0,14.0,7.0,False,0.36104038737779914,0,0,True,correct
+8715,23.0,3.0,39.0,20.0,False,0.42599793130117153,0,0,True,correct
+8720,19.0,6.0,58.0,38.0,False,0.37022234458990494,0,0,True,correct
+8722,12.0,3.0,29.0,22.0,False,0.24346658189936166,0,0,True,correct
+8730,135.0,12.0,246.0,159.0,False,0.6485157215779653,1,0,False,False positive (false alarm): large and complex but clean
+8732,32.0,3.0,101.0,64.0,False,0.5349490061721544,1,0,False,False positive (false alarm): other
+8733,33.0,3.0,98.0,64.0,False,0.5648187569825934,1,0,False,False positive (false alarm): other
+8734,52.0,4.0,121.0,75.0,False,0.6193886137826476,1,0,False,False positive (false alarm): other
+8744,61.0,7.0,92.0,56.0,False,0.40428297191783463,0,0,True,correct
+8745,171.0,10.0,356.0,236.0,False,0.5733337313648206,1,0,False,False positive (false alarm): large and complex but clean
+8747,250.0,19.0,955.0,648.0,False,0.5835592960743168,1,0,False,False positive (false alarm): large and complex but clean
+8751,63.0,7.0,145.0,83.0,False,0.5066556756512199,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8752,3.0,1.0,6.0,4.0,False,0.45841427007492536,0,0,True,correct
+8758,37.0,6.0,104.0,69.0,False,0.5188550741637732,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)
+8759,24.0,3.0,31.0,19.0,False,0.3576200923411913,0,0,True,correct
+8763,42.0,4.0,103.0,59.0,False,0.5281365496205724,1,0,False,False positive (false alarm): borderline probability (threshold +/- 0.05)

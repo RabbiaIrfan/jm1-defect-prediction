@@ -1,0 +1,25 @@
+{
+  "rows": 10885,
+  "columns": 22,
+  "defective": 2106,
+  "clean": 8779,
+  "defective_pct": 19.35,
+  "missing_by_column": {
+    "uniq_Op": 5,
+    "uniq_Opnd": 5,
+    "total_Op": 5,
+    "total_Opnd": 5,
+    "branchCount": 5
+  },
+  "rows_with_missing": 5,
+  "exact_duplicate_rows": 1973,
+  "feature_duplicate_rows": 2061,
+  "feature_vectors_with_conflicting_labels": 88,
+  "non_integer_count_rows": 1,
+  "n_ne_totalOp_plus_totalOpnd": 141,
+  "zero_halstead_but_loc_gt1": 1332,
+  "zero_halstead_defect_rate": 0.244,
+  "feature_pairs_abs_corr_gt_0.95": 14,
+  "max_abs_corr_feature_vs_label": 0.245,
+  "time_or_project_or_module_id_column": false
+}

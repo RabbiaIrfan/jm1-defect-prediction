@@ -1,0 +1,18 @@
+{
+  "best_baseline": "Logistic regression (tuned)",
+  "best_tree_ensemble": "LightGBM",
+  "best_model_by_f1": "LightGBM",
+  "ablation_model": "LightGBM",
+  "rq1_success_rule_met_by_any_model": false,
+  "rq3_median_spearman": 0.4844155844155844,
+  "rq3_rule": "agree if >0.7, disagree if <0.3",
+  "rq3_verdict": "partial agreement",
+  "n_seeds": 10,
+  "n_trials": 30,
+  "rows_clean": 8766,
+  "rows_raw": 10880,
+  "leak_pct_raw_mean": 23.37,
+  "leak_pct_dedup_mean": 0.0,
+  "total_minutes": 19.5,
+  "quick_mode": false
+}

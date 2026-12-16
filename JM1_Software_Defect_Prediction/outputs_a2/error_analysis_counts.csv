@@ -1,0 +1,9 @@
+category,count
+False positive (false alarm): large and complex but clean,115
+False positive (false alarm): other,104
+False positive (false alarm): borderline probability (threshold +/- 0.05),98
+False positive (false alarm): zero Halstead counts (extraction gap),82
+False negative (missed defect): small module but defective,80
+False negative (missed defect): other,36
+False negative (missed defect): borderline probability (threshold +/- 0.05),30
+False negative (missed defect): zero Halstead counts (extraction gap),7

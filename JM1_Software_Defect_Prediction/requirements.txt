@@ -1,0 +1,10 @@
+# versions used to produce the reported numbers (Colab may differ slightly)
+# python 3.12.3
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+lightgbm==4.7.0
+shap==0.54.1
+matplotlib==3.11.2

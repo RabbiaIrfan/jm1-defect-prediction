@@ -1,0 +1,6 @@
+step,rows,defective,clean
+0 Original data,10885,2106,8779
+1 Drop rows with missing values,10880,2103,8777
+2 Drop rows with non-integer count metrics,10879,2103,8776
+3 Drop rows where n != total_Op + total_Opnd,10739,2057,8682
+4 Drop exact duplicates (features + label),8766,1958,6808
